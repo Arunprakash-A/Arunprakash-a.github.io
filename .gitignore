@@ -1,0 +1,6 @@
+# Python bytecode from the scripts under tools/
+__pycache__/
+*.py[cod]
+
+# Decoded book text — derived data, rebuilt by tools/vedanta-glossary
+.books-cache/

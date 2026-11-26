@@ -201,6 +201,7 @@ exclude:
   - /node_modules
   - /screenshots
   - /test
+  - /tools
   - /vendor
 
 defaults:
