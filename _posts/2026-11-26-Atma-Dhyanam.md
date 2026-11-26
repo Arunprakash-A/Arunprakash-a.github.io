@@ -20,7 +20,13 @@ excerpt: "Session-wise Tamil notes from Swami Sankarananda's Atma Dhyanam medita
 Vidyalayam</a>). ஒவ்வொரு அமர்விலும் வழிகாட்டப்பட்ட தியானமும், அதற்கான வேதாந்த விளக்கமும்
 உள்ளன. கீழே ஒவ்வொரு கார்டும் ஒரு பகுதி — தட்டினால் அந்தப் பகுதியின் முழுக் குறிப்புகள்
 திறக்கும். மேலே உள்ள <strong>சொல்லடைவு</strong> இந்த அமர்வுகளில் சுவாமி விளக்கிய சொற்களைத்
-தொகுக்கிறது. பயிற்சி தொடரும்போது இந்தத் தொகுப்பும் வளரும்.</p>
+தொகுக்கிறது.</p>
+
+<p class="vs-disclaimer"><strong>குறிப்பு:</strong> இவை காணொளிகளின் தானியங்கி வசனங்களிலிருந்து
+(auto-captions) தானாகத் தொகுக்கப்பட்ட குறிப்புகள் — சுவாமியின் சொற்பொழிவின் சொல்லுக்குச் சொல்
+பதிவு அல்ல. பிழைகளோ விடுபடல்களோ இருக்கக்கூடும்; ஐயம் எழும்போது மூல காணொளியைக் கேட்டுச்
+சரிபார்த்துக்கொள்ளுங்கள். <em>(These notes are generated automatically from the video
+transcripts and may contain errors — please refer to the original talk.)</em></p>
 
 <details class="vs-gloss">
   <summary class="vs-gloss__head">சொல்லடைவு — 61 சொற்கள் <span class="vs-gloss__hint">(ஒரு சொல்லைத் தட்டினால் சுவாமி அளித்த விளக்கம் தோன்றும்)</span></summary>
@@ -2935,6 +2941,9 @@ Vidyalayam</a>). ஒவ்வொரு அமர்விலும் வழி�
 .vs-chip--more{color:var(--vs-accent)}
 .vs-card__cta{margin-top:auto;font-size:.85rem;font-weight:600;color:var(--vs-accent)}
 .vs-hidden{display:none}
+.vs-wrap .vs-disclaimer{font-size:.86rem;line-height:1.6;color:var(--vs-muted);
+  border:1px dashed var(--vs-line);border-radius:12px;padding:12px 16px;margin:18px 0 0}
+.vs-wrap .vs-disclaimer strong{color:var(--vs-fg)}
 .vs-gloss{border:1px solid var(--vs-line);border-radius:14px;background:var(--vs-card);
   box-shadow:var(--vs-shadow);padding:0;margin:26px 0 8px}
 .vs-gloss__head{cursor:pointer;list-style:none;padding:15px 20px;font-size:.95rem;font-weight:700;
