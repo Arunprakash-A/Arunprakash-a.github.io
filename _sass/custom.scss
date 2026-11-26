@@ -353,7 +353,9 @@ a > .item__header, a.item__header, .item__header > a {
   .g-card__body {
     padding: map-get($spacers, 1) map-get($spacers, 3) map-get($spacers, 4);
     border-top: 1px solid var(--rule);
-    font-family: $serif;
+    /* Source Serif 4 carries no Tamil, and left to itself the browser picks a
+       fallback run by run and drops some of them. Name Tamil faces outright. */
+    font-family: $serif, "Noto Sans Tamil", "Latha", "Nirmala UI", sans-serif;
     font-size: 1rem;
     color: var(--ink-soft);
     animation: g-card-in .3s ease;
