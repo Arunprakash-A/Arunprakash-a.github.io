@@ -23,153 +23,129 @@ Vidyalayam</a>). ஒவ்வொரு அமர்விலும் வழி�
 தொகுக்கிறது. பயிற்சி தொடரும்போது இந்தத் தொகுப்பும் வளரும்.</p>
 
 <details class="vs-gloss">
-  <summary class="vs-gloss__head">சொல்லடைவு — 73 சொற்கள் <span class="vs-gloss__hint">(ஒரு சொல்லைத் தட்டினால் சுவாமி அளித்த விளக்கம் தோன்றும்)</span></summary>
+  <summary class="vs-gloss__head">சொல்லடைவு — 61 சொற்கள் <span class="vs-gloss__hint">(ஒரு சொல்லைத் தட்டினால் சுவாமி அளித்த விளக்கம் தோன்றும்)</span></summary>
   <div class="vs-gloss__grid">
     <button class="vs-term" type="button" data-note="vsterm0"
       data-title="அகம் ப்ரஹ்மாஸ்மி" data-byline="பகுதி 5">அகம் ப்ரஹ்மாஸ்மி</button>
     <button class="vs-term" type="button" data-note="vsterm1"
       data-title="அத்யாரோப–அபவாதம்" data-byline="பகுதி 5">அத்யாரோப–அபவாதம்</button>
     <button class="vs-term" type="button" data-note="vsterm2"
-      data-title="அபரோக்ஷம்" data-byline="பகுதி 10, 12">அபரோக்ஷம்</button>
+      data-title="அபரோக்ஷம் / நித்ய அபரோக்ஷம்" data-byline="பகுதி 10">அபரோக்ஷம் / நித்ய அபரோக்ஷம்</button>
     <button class="vs-term" type="button" data-note="vsterm3"
       data-title="அபஹதபாப்மா" data-byline="பகுதி 10">அபஹதபாப்மா</button>
     <button class="vs-term" type="button" data-note="vsterm4"
-      data-title="அரிஷட்வர்க்கம் (ஆறு உட்பகைகள்)" data-byline="பகுதி 4">அரிஷட்வர்க்கம் (ஆறு உட்பகைகள்)</button>
+      data-title="அரிஷட்வர்க்கம்" data-byline="பகுதி 4">அரிஷட்வர்க்கம்</button>
     <button class="vs-term" type="button" data-note="vsterm5"
-      data-title="அவதாரம் / பிறர் பொருட்டுப் பிறப்பு" data-byline="பகுதி 9">அவதாரம் / பிறர் பொருட்டுப் பிறப்பு</button>
+      data-title="அவதாரம்" data-byline="பகுதி 9">அவதாரம்</button>
     <button class="vs-term" type="button" data-note="vsterm6"
       data-title="ஆகாஶவத் ஆத்மா" data-byline="பகுதி 9">ஆகாஶவத் ஆத்மா</button>
     <button class="vs-term" type="button" data-note="vsterm7"
-      data-title="ஆத்மந ஆகாஶஃ ஸம்பூதஃ" data-byline="பகுதி 9">ஆத்மந ஆகாஶஃ ஸம்பூதஃ</button>
-    <button class="vs-term" type="button" data-note="vsterm8"
       data-title="ஆத்மனஸ்து காமாய ஸர்வம் ப்ரியம் பவதி" data-byline="பகுதி 6">ஆத்மனஸ்து காமாய ஸர்வம் ப்ரியம் பவதி</button>
-    <button class="vs-term" type="button" data-note="vsterm9"
+    <button class="vs-term" type="button" data-note="vsterm8"
       data-title="ஆனந்தமய கோசம்" data-byline="பகுதி 2">ஆனந்தமய கோசம்</button>
-    <button class="vs-term" type="button" data-note="vsterm10"
-      data-title="ஆனந்தோ ப்ரஹ்மேதி வ்யாஜானாத்" data-byline="பகுதி 9">ஆனந்தோ ப்ரஹ்மேதி வ்யாஜானாத்</button>
-    <button class="vs-term" type="button" data-note="vsterm11"
+    <button class="vs-term" type="button" data-note="vsterm9"
       data-title="ஆர்த்தர், ஜிஜ்ஞாசு" data-byline="பகுதி 10">ஆர்த்தர், ஜிஜ்ஞாசு</button>
-    <button class="vs-term" type="button" data-note="vsterm12"
-      data-title="இச்சா–ஞான–க்ரியா சக்திகள்" data-byline="பகுதி 12">இச்சா–ஞான–க்ரியா சக்திகள்</button>
-    <button class="vs-term" type="button" data-note="vsterm13"
+    <button class="vs-term" type="button" data-note="vsterm10"
       data-title="இதம்–அகம்" data-byline="பகுதி 4">இதம்–அகம்</button>
-    <button class="vs-term" type="button" data-note="vsterm14"
+    <button class="vs-term" type="button" data-note="vsterm11"
       data-title="உற்றறிவு" data-byline="பகுதி 10">உற்றறிவு</button>
-    <button class="vs-term" type="button" data-note="vsterm15"
+    <button class="vs-term" type="button" data-note="vsterm12"
       data-title="ஏகம் ஏவ அத்விதீயம்" data-byline="பகுதி 9">ஏகம் ஏவ அத்விதீயம்</button>
-    <button class="vs-term" type="button" data-note="vsterm16"
-      data-title="ஏழு ஞான பூமிகைகள்" data-byline="பகுதி 3">ஏழு ஞான பூமிகைகள்</button>
-    <button class="vs-term" type="button" data-note="vsterm17"
+    <button class="vs-term" type="button" data-note="vsterm13"
       data-title="கண்ணுறுதல் / கருத்துறுதல்" data-byline="பகுதி 11">கண்ணுறுதல் / கருத்துறுதல்</button>
-    <button class="vs-term" type="button" data-note="vsterm18"
+    <button class="vs-term" type="button" data-note="vsterm14"
       data-title="கயிறு–பாம்பு" data-byline="பகுதி 10">கயிறு–பாம்பு</button>
-    <button class="vs-term" type="button" data-note="vsterm19"
+    <button class="vs-term" type="button" data-note="vsterm15"
       data-title="கர்மண்யேவாதிகாரஸ்தே" data-byline="பகுதி 10">கர்மண்யேவாதிகாரஸ்தே</button>
-    <button class="vs-term" type="button" data-note="vsterm20"
+    <button class="vs-term" type="button" data-note="vsterm16"
       data-title="கும்பகம்" data-byline="பகுதி 3">கும்பகம்</button>
-    <button class="vs-term" type="button" data-note="vsterm21"
+    <button class="vs-term" type="button" data-note="vsterm17"
+      data-title="கூடஸ்த சாட்சி" data-byline="பகுதி 3">கூடஸ்த சாட்சி</button>
+    <button class="vs-term" type="button" data-note="vsterm18"
       data-title="சக்திநிபாதம்" data-byline="பகுதி 11">சக்திநிபாதம்</button>
-    <button class="vs-term" type="button" data-note="vsterm22"
+    <button class="vs-term" type="button" data-note="vsterm19"
       data-title="சாட்சி நிலை" data-byline="பகுதி 11">சாட்சி நிலை</button>
-    <button class="vs-term" type="button" data-note="vsterm23"
+    <button class="vs-term" type="button" data-note="vsterm20"
       data-title="சாந்த / கோர விருத்திகள்" data-byline="பகுதி 8">சாந்த / கோர விருத்திகள்</button>
-    <button class="vs-term" type="button" data-note="vsterm24"
+    <button class="vs-term" type="button" data-note="vsterm21"
       data-title="சாம்பவி" data-byline="பகுதி 1">சாம்பவி</button>
-    <button class="vs-term" type="button" data-note="vsterm25"
-      data-title="சிதாபாசம் (பிரதிபிம்பம்)" data-byline="பகுதி 4">சிதாபாசம் (பிரதிபிம்பம்)</button>
-    <button class="vs-term" type="button" data-note="vsterm26"
-      data-title="சிதாபாசம், கூடஸ்த சாட்சி" data-byline="பகுதி 3">சிதாபாசம், கூடஸ்த சாட்சி</button>
-    <button class="vs-term" type="button" data-note="vsterm27"
+    <button class="vs-term" type="button" data-note="vsterm22"
+      data-title="சிதாபாசம்" data-byline="பகுதி 3">சிதாபாசம்</button>
+    <button class="vs-term" type="button" data-note="vsterm23"
       data-title="சிரவணம்–மனனம்–நிதித்யாசனம்" data-byline="பகுதி 2">சிரவணம்–மனனம்–நிதித்யாசனம்</button>
-    <button class="vs-term" type="button" data-note="vsterm28"
-      data-title="சிற்றாகாசம்" data-byline="பகுதி 7">சிற்றாகாசம்</button>
-    <button class="vs-term" type="button" data-note="vsterm29"
+    <button class="vs-term" type="button" data-note="vsterm24"
       data-title="சுகாசனம்" data-byline="பகுதி 2">சுகாசனம்</button>
-    <button class="vs-term" type="button" data-note="vsterm30"
+    <button class="vs-term" type="button" data-note="vsterm25"
       data-title="சோகம், மோகம், பயம்" data-byline="பகுதி 9">சோகம், மோகம், பயம்</button>
-    <button class="vs-term" type="button" data-note="vsterm31"
+    <button class="vs-term" type="button" data-note="vsterm26"
       data-title="ஜீவன்முக்தன்" data-byline="பகுதி 3">ஜீவன்முக்தன்</button>
-    <button class="vs-term" type="button" data-note="vsterm32"
+    <button class="vs-term" type="button" data-note="vsterm27"
       data-title="ஞாதா–கர்த்தா–போக்தா" data-byline="பகுதி 12">ஞாதா–கர்த்தா–போக்தா</button>
-    <button class="vs-term" type="button" data-note="vsterm33"
-      data-title="தகர வித்யா / தகராகாசம்" data-byline="பகுதி 7">தகர வித்யா / தகராகாசம்</button>
-    <button class="vs-term" type="button" data-note="vsterm34"
+    <button class="vs-term" type="button" data-note="vsterm28"
+      data-title="தகர வித்யை / தகராகாசம்" data-byline="பகுதி 7">தகர வித்யை / தகராகாசம்</button>
+    <button class="vs-term" type="button" data-note="vsterm29"
       data-title="தமேவ பாந்தமனுபாதி ஸர்வம்" data-byline="பகுதி 6">தமேவ பாந்தமனுபாதி ஸர்வம்</button>
-    <button class="vs-term" type="button" data-note="vsterm35"
+    <button class="vs-term" type="button" data-note="vsterm30"
       data-title="தஸ்ய பாஸா ஸர்வம் விபாதி" data-byline="பகுதி 6">தஸ்ய பாஸா ஸர்வம் விபாதி</button>
-    <button class="vs-term" type="button" data-note="vsterm36"
-      data-title="திருக்–திருஷ்ய விவேகம்" data-byline="பகுதி 3">திருக்–திருஷ்ய விவேகம்</button>
-    <button class="vs-term" type="button" data-note="vsterm37"
+    <button class="vs-term" type="button" data-note="vsterm31"
       data-title="திருக்–திருஷ்யம்" data-byline="பகுதி 2">திருக்–திருஷ்யம்</button>
-    <button class="vs-term" type="button" data-note="vsterm38"
+    <button class="vs-term" type="button" data-note="vsterm32"
       data-title="த்யாயதீவ லேலாயதீவ" data-byline="பகுதி 7">த்யாயதீவ லேலாயதீவ</button>
-    <button class="vs-term" type="button" data-note="vsterm39"
+    <button class="vs-term" type="button" data-note="vsterm33"
       data-title="ந தத்ர ஸூர்யோ பாதி…" data-byline="பகுதி 6">ந தத்ர ஸூர்யோ பாதி…</button>
-    <button class="vs-term" type="button" data-note="vsterm40"
+    <button class="vs-term" type="button" data-note="vsterm34"
       data-title="நாடி சுத்தி பிராணாயாமம்" data-byline="பகுதி 5">நாடி சுத்தி பிராணாயாமம்</button>
-    <button class="vs-term" type="button" data-note="vsterm41"
+    <button class="vs-term" type="button" data-note="vsterm35"
       data-title="பகு உணர்வு" data-byline="பகுதி 4">பகு உணர்வு</button>
-    <button class="vs-term" type="button" data-note="vsterm42"
-      data-title="பஞ்ச பிராணன்கள், முக்கிய பிராணன்" data-byline="பகுதி 5">பஞ்ச பிராணன்கள், முக்கிய பிராணன்</button>
-    <button class="vs-term" type="button" data-note="vsterm43"
+    <button class="vs-term" type="button" data-note="vsterm36"
+      data-title="பஞ்ச பிராணன்கள்" data-byline="பகுதி 3">பஞ்ச பிராணன்கள்</button>
+    <button class="vs-term" type="button" data-note="vsterm37"
       data-title="பஞ்சீகரணம்" data-byline="பகுதி 10">பஞ்சீகரணம்</button>
-    <button class="vs-term" type="button" data-note="vsterm44"
-      data-title="படிக்கட்டு ஏறும்போது" data-byline="பகுதி 1">படிக்கட்டு ஏறும்போது</button>
-    <button class="vs-term" type="button" data-note="vsterm45"
+    <button class="vs-term" type="button" data-note="vsterm38"
       data-title="பட்டறிவு" data-byline="பகுதி 10">பட்டறிவு</button>
-    <button class="vs-term" type="button" data-note="vsterm46"
+    <button class="vs-term" type="button" data-note="vsterm39"
       data-title="பிரதிபோதம்" data-byline="பகுதி 5">பிரதிபோதம்</button>
-    <button class="vs-term" type="button" data-note="vsterm47"
+    <button class="vs-term" type="button" data-note="vsterm40"
       data-title="பிரத்யபிஜ்ஞா" data-byline="பகுதி 4">பிரத்யபிஜ்ஞா</button>
-    <button class="vs-term" type="button" data-note="vsterm48"
-      data-title="பூரகம், கும்பகம், ரேசகம், பந்தம்" data-byline="பகுதி 1">பூரகம், கும்பகம், ரேசகம், பந்தம்</button>
-    <button class="vs-term" type="button" data-note="vsterm49"
+    <button class="vs-term" type="button" data-note="vsterm41"
+      data-title="பிரியம்–பிரியதரம்–பிரியதமம்" data-byline="பகுதி 6">பிரியம்–பிரியதரம்–பிரியதமம்</button>
+    <button class="vs-term" type="button" data-note="vsterm42"
+      data-title="பூரகம், கும்பகம், ரேசகம்" data-byline="பகுதி 1">பூரகம், கும்பகம், ரேசகம்</button>
+    <button class="vs-term" type="button" data-note="vsterm43"
       data-title="பெற்றறிவு" data-byline="பகுதி 10">பெற்றறிவு</button>
-    <button class="vs-term" type="button" data-note="vsterm50"
+    <button class="vs-term" type="button" data-note="vsterm44"
       data-title="பொது உணர்வு" data-byline="பகுதி 4">பொது உணர்வு</button>
-    <button class="vs-term" type="button" data-note="vsterm51"
-      data-title="ப்ரதிபோதவிதிதம்" data-byline="பகுதி 6">ப்ரதிபோதவிதிதம்</button>
-    <button class="vs-term" type="button" data-note="vsterm52"
-      data-title="மந்திரத்தை ஒலி குறைத்துச் சொல்வது" data-byline="பகுதி 11">மந்திரத்தை ஒலி குறைத்துச் சொல்வது</button>
-    <button class="vs-term" type="button" data-note="vsterm53"
+    <button class="vs-term" type="button" data-note="vsterm45"
       data-title="மனமே பந்தம், மனமே மோட்சம்" data-byline="பகுதி 2">மனமே பந்தம், மனமே மோட்சம்</button>
-    <button class="vs-term" type="button" data-note="vsterm54"
-      data-title="மனம் சூக்ஷ்ம பஞ்சபூதங்களால் ஆனது" data-byline="பகுதி 2">மனம் சூக்ஷ்ம பஞ்சபூதங்களால் ஆனது</button>
-    <button class="vs-term" type="button" data-note="vsterm55"
+    <button class="vs-term" type="button" data-note="vsterm46"
       data-title="மாஹம் ப்ரஹ்ம நிராகுர்யாம்…" data-byline="பகுதி 7">மாஹம் ப்ரஹ்ம நிராகுர்யாம்…</button>
-    <button class="vs-term" type="button" data-note="vsterm56"
+    <button class="vs-term" type="button" data-note="vsterm47"
       data-title="மிகு உணர்வு" data-byline="பகுதி 4">மிகு உணர்வு</button>
-    <button class="vs-term" type="button" data-note="vsterm57"
-      data-title="மும்மலம் (ஆணவம், கன்மம், மாயை)" data-byline="பகுதி 10">மும்மலம் (ஆணவம், கன்மம், மாயை)</button>
-    <button class="vs-term" type="button" data-note="vsterm58"
+    <button class="vs-term" type="button" data-note="vsterm48"
+      data-title="மும்மலம்" data-byline="பகுதி 10">மும்மலம்</button>
+    <button class="vs-term" type="button" data-note="vsterm49"
       data-title="மூன்றாவது கண் / நெற்றிக்கண்" data-byline="பகுதி 12">மூன்றாவது கண் / நெற்றிக்கண்</button>
-    <button class="vs-term" type="button" data-note="vsterm59"
-      data-title="யத்ர யத்ர மனோ யாதி … தத்ர தத்ர …" data-byline="பகுதி 4">யத்ர யத்ர மனோ யாதி … தத்ர தத்ர …</button>
-    <button class="vs-term" type="button" data-note="vsterm60"
-      data-title="யோகமாயா / லோகமாயா, “மானச பூஜை பல கோடி மடங்கு" data-byline="பகுதி 7">யோகமாயா / லோகமாயா, “மானச பூஜை பல கோடி மடங்கு</button>
-    <button class="vs-term" type="button" data-note="vsterm61"
-      data-title="ரஸம்" data-byline="பகுதி 8">ரஸம்</button>
-    <button class="vs-term" type="button" data-note="vsterm62"
+    <button class="vs-term" type="button" data-note="vsterm50"
+      data-title="ரஸம் / ஸ்வ ரஸம்" data-byline="பகுதி 8">ரஸம் / ஸ்வ ரஸம்</button>
+    <button class="vs-term" type="button" data-note="vsterm51"
       data-title="ரஸாபாஸம்" data-byline="பகுதி 8">ரஸாபாஸம்</button>
-    <button class="vs-term" type="button" data-note="vsterm63"
+    <button class="vs-term" type="button" data-note="vsterm52"
       data-title="ரஸாஸ்வாதம்" data-byline="பகுதி 8">ரஸாஸ்வாதம்</button>
-    <button class="vs-term" type="button" data-note="vsterm64"
+    <button class="vs-term" type="button" data-note="vsterm53"
       data-title="ராஸ லீலை" data-byline="பகுதி 8">ராஸ லீலை</button>
-    <button class="vs-term" type="button" data-note="vsterm65"
+    <button class="vs-term" type="button" data-note="vsterm54"
+      data-title="வாசிகம், உபாம்சு, மானசம்" data-byline="பகுதி 11">வாசிகம், உபாம்சு, மானசம்</button>
+    <button class="vs-term" type="button" data-note="vsterm55"
       data-title="வாத்ஸல்ய, ஸக்ய, தாஸ்ய, மாதுர்ய பாவங்கள்" data-byline="பகுதி 8">வாத்ஸல்ய, ஸக்ய, தாஸ்ய, மாதுர்ய பாவங்கள்</button>
-    <button class="vs-term" type="button" data-note="vsterm66"
-      data-title="விசிஷ்டாத்வைதம் (சுவாமியின் விளக்கம்)" data-byline="பகுதி 10">விசிஷ்டாத்வைதம் (சுவாமியின் விளக்கம்)</button>
-    <button class="vs-term" type="button" data-note="vsterm67"
-      data-title="விஜ்ஞான கனம்" data-byline="பகுதி 10">விஜ்ஞான கனம்</button>
-    <button class="vs-term" type="button" data-note="vsterm68"
-      data-title="விஷய சுகத்தின் தோஷங்கள்; பிரியம்–பிரியதரம்–பிரியதமம்" data-byline="பகுதி 6">விஷய சுகத்தின் தோஷங்கள்; பிரியம்–பிரியதரம்–பிரியதமம்</button>
-    <button class="vs-term" type="button" data-note="vsterm69"
-      data-title="ஸஹ நாவவது" data-byline="பகுதி 3">ஸஹ நாவவது</button>
-    <button class="vs-term" type="button" data-note="vsterm70"
+    <button class="vs-term" type="button" data-note="vsterm56"
+      data-title="விசிஷ்டாத்வைதம்" data-byline="பகுதி 10">விசிஷ்டாத்வைதம்</button>
+    <button class="vs-term" type="button" data-note="vsterm57"
+      data-title="ஸஹ நாவவது" data-byline="பகுதி 2">ஸஹ நாவவது</button>
+    <button class="vs-term" type="button" data-note="vsterm58"
       data-title="ஸ்ம௃தி விப்ரமம்" data-byline="பகுதி 9">ஸ்ம௃தி விப்ரமம்</button>
-    <button class="vs-term" type="button" data-note="vsterm71"
+    <button class="vs-term" type="button" data-note="vsterm59"
       data-title="ஸ்வரூப அவஸ்தானம்" data-byline="பகுதி 7">ஸ்வரூப அவஸ்தானம்</button>
-    <button class="vs-term" type="button" data-note="vsterm72"
+    <button class="vs-term" type="button" data-note="vsterm60"
       data-title="ஹரே கிருஷ்ண மகா மந்திரம்" data-byline="பகுதி 1">ஹரே கிருஷ்ண மகா மந்திரம்</button>
   </div>
 </details>
@@ -2692,298 +2668,247 @@ Vidyalayam</a>). ஒவ்வொரு அமர்விலும் வழி�
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm0" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 5</span> பிருஹதாரண்யக உபநிஷத் 1.4.10 (மகாவாக்கியம்)</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 5</span> “நானே பிரம்மம்” — பிருஹதாரண்யக உபநிஷத்தின் மகாவாக்கியம் (1.4.10).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm1" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 5</span> முதலில் ஒன்றை ஏற்றிச் சொல்லி, பின் மறுக்கும் வேதாந்த உபதேச முறை</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 5</span> முதலில் ஒன்றை ஏற்றிச் சொல்லி, பின் அதை மறுத்து நீக்கும் வேதாந்த உபதேச முறை.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm2" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> பிருஹதாரண்யகம் 3.4.1 (“யத் ஸாக்ஷாத் அபரோக்ஷாத் ப்ரஹ்ம…”) — என் பரிந்துரை</p>
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 12</span> பகுதி 10-ல் விளக்கப்பட்ட “நித்ய அபரோக்ஷம்” கருத்துடன் தொடர்புடையது</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> ஆத்மா தன்னிலையாலேயே அறியப்படுவது. “உடனடி அனுபவம்” என்றுகூடச் சொல்லக்கூடாது — அது இரண்டாவதைக் குறிக்கும்; அறியப்படுதல் அதன் உள்ளார்ந்த ஸ்வரூபம், எனவே நித்ய அபரோக்ஷம்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm3" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> சாந்தோக்ய உபநிஷத் 8.7.1. “சுத்த–புத்த–முக்த” — அத்வைத நூல்களில் வழக்கான சொற்றொடர்; ஒரு குறிப்பிட்ட வேத வசனமாக எனக்குத் தெரியவில்லை</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> பாபம் தொடாத, என்றும் சுத்த–புத்த–முக்தமான ஆத்ம இயல்பு (சாந்தோக்ய உபநிஷத் 8.7.1).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm4" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> காமம், க்ரோதம், லோபம், மோகம், மதம், மாத்ஸர்யம்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> ஆறு உட்பகைகள் — காமம், க்ரோதம், லோபம், மோகம், மதம், மாத்ஸர்யம்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm5" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 9</span> கீதை 4.7–8; லோக ஸங்க்ரஹம் — கீதை 3.20 (என் பரிந்துரை; டிரான்ஸ்கிரிப்டில் “லோக ஸம்ஸ்காரம்” என்று வருகிறது)</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 9</span> தனக்காக அல்லாமல் பிறர் பொருட்டுப் பிறப்பது (பகவத் கீதை 4.7–8).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm6" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 9</span> ஆத்மாவும் ஆகாயம் போல; ஆத்மாவிலிருந்துதான் ஆகாயமே பிறந்தது: “தஸ்மாத் வா ஏதஸ்மாத் ஆத்மந ஆகாஶஃ ஸம்பூதஃ” (தைத்திரீயம்). ஆத்மாவுக்குள் எல்லாம் அடங்கும்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 9</span> ஆகாயம்போல் ஆத்மா எல்லாவற்றையும் தன்னுள் அடக்கியிருக்கிறது; ஆகாயமே ஆத்மாவிலிருந்து பிறந்தது — “தஸ்மாத் வா ஏதஸ்மாத் ஆத்மந ஆகாஶஃ ஸம்பூதஃ” (தைத்திரீயம் 2.1).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm7" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 9</span> தைத்திரீய உபநிஷத் 2.1 (சுவாமி உபநிஷத்தைக் குறிப்பிடுகிறார்)</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 6</span> எதுவும் அதற்காகவே பிரியமாவதில்லை; தனக்கான சுகத்தின் பொருட்டே எல்லாம் பிரியமாகிறது. திரைச்சீலையை நான் விரும்புவது ஜன்னலுக்காக அல்ல — என் சுகத்திற்காக; என் அன்பெல்லாம் என் மீதுள்ள அன்பின் ஒரு நிலை.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm8" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 6</span> எல்லாம் தன்னை முன்னிட்டே பிரியமாகிறது. உதாரணம்: வீட்டுத் திரைச்சீலை நான் விரும்புவது ஜன்னலுக்காக அல்ல, என் சுகத்தின் பொருட்டு. என் அன்பெல்லாம் என் மீதுள்ள அன்பின் ஒரு நிலை</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 2</span> பஞ்ச கோசங்களில் உள்ளான கோசம். ஆனால் ஆத்மா அதற்குப் பின்னால் உடலுக்குள்ளோ மனதுக்குள்ளோ ஓரிடத்தில் தேங்கியிருக்கும் பொருள் அல்ல — அது சர்வ வியாபகம்; ஆத்மாவுக்குள்தான் மனம் இருக்கிறது.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm9" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 2</span> பஞ்சகோசங்களில் ஒன்று — தைத்திரீய உபநிஷத், பிரம்மானந்த வல்லி</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> துன்பத்தால் இறைவனை நாடுபவன் ஆர்த்தர்; அறிய விரும்பி நாடுபவன் ஜிஜ்ஞாசு (பகவத் கீதை 7.16-ன் பக்தர் வகைகள்).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm10" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 9</span> தைத்திரீய உபநிஷத் 3.6</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> “இது” என்று எழும் விருத்தியும் “நான்” என்று எழும் விருத்தியும். இரண்டும் தனித்தனியே அல்ல — ஒரே சமயத்தில் இணைந்தே எழுகின்றன; பார்ப்பவன் உணர்ச்சியிலும் எண்ணத்திலும் கலந்தே இருக்கிறான்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm11" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> கீதை 7.16 (நான்கு வகை பக்தர்கள்) — சொற்கள் அங்கிருந்து வந்தவை; சுவாமி வசனத்தைச் சொல்லவில்லை</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> கண்ணால் உற்று நோக்கி நேரடியாக அறிவது.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm12" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 12</span> சைவ, சாக்த மரபுகளில் வழக்கான மூன்று (எ.கா. லலிதா ஸஹஸ்ரநாமம் — “இச்சாஶக்தி–ஜ்ஞானஶக்தி–க்ரியாஶக்திஸ்வரூபிணீ”). சுவாமி நூலைக் குறிப்பிடவில்லை — என் பரிந்துரை</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 9</span> “ஒன்றே, இரண்டற்றது” — சாந்தோக்ய உபநிஷத் 6.2.1.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm13" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> உள்ளத்தில் உணர்ச்சி, உணர்வு, எண்ணங்கள் இருப்பதையும், இவற்றைப் பார்க்கும் ஒருவன் இருப்பதையும் பார்த்தோம். அவனைத் தேடினால் — உணர்ச்சியிலும், உணர்விலும், எண்ணத்திலும் இருக்கிறான்; இவற்றை விட்டுத் தனியாக இருந்ததில்லை, கலந்தே இருக்கிறான்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 11</span> சாட்சியாக உற்று நோக்கிக்கொண்டிருப்பது கண்ணுறுதல்; அகங்காரம் எழுந்து அது கருத்தில் பிடிபடுவது கருத்துறுதல். கருத்துறுதல் நிகழும்போது அந்த அகங்காரத்தை அன்புடன் வெளியேற்றி, தன்னில் தானாக இருக்க வேண்டும் (சுவாமியின் தமிழ்ச் சொல்லாடல்).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm14" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> கண்ணால் உற்று நோக்கி நேரடியாக</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> இருளில் கயிற்றைப் பாம்பாகக் காண்பதுபோல், இல்லாததை இருப்பதாகக் காட்டும் அத்வைதத்தின் வழக்கான உவமை.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm15" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 9</span> சாந்தோக்ய உபநிஷத் 6.2.1</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> “செயலில் மட்டுமே உனக்கு உரிமை; பலனில் இல்லை” (பகவத் கீதை 2.47).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm16" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 3</span> யோக வாசிஷ்டம் முதலிய நூல்களில் விளக்கப்படுவது</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 3</span> சுவாசத்தை உள்ளே நிறுத்தி வைத்திருத்தல். இதிலேயே மூன்றையும் சோதிக்கலாம்: “செய்வேன்” என்பது கர்த்தா, “எட்டு தாண்டிவிட்டது” என்பது ஞாதா, குளிர்ந்த காற்று உள்ளே செல்வதை உணர்வது போக்தா.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm17" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 11</span> சுவாமியின் தமிழ்ச் சொல்லாடல்; நூல் மூலம் குறிப்பிடப்படவில்லை</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 3</span> விருத்திகளுக்குள் கலந்திருந்தும் மாறாமல் நிற்கும் சாட்சி உணர்வு; சிதாபாசம் என்னும் பிரதிபிம்பத்திற்கு மூலமான மாறாத சித்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm18" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> அத்வைதத்தின் வழக்கான உதாரணம் (எ.கா. விவேகசூடாமணி)</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 11</span> இறையருள் தானாக இறங்குதல் (சைவ மரபின் சொல்); முயற்சியால் வருவிக்க முடியாது — “அது தானாய் நிகழும்”.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm19" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> கீதை 2.47</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 11</span> எண்ணம், உணர்ச்சி, உணர்வு — எதிலும் கலக்காமல் அவற்றை உற்றுநோக்கிக்கொண்டிருக்கும் நிலை.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm20" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 3</span> “சுவாசிப்பேன், கும்பகம் செய்வேன், விடுவேன்” — கர்த்தா; “எட்டு தாண்டிவிட்டது” — ஞாதா; குளிர்ந்த காற்று உள்ளே செல்வதையும் வெப்பமானது வெளியே வருவதையும் உணர்வது — போக்தா</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 8</span> தியானத்தில் அமைதியாகத் தோன்றும் விருத்தி சாந்தம்; கொந்தளிப்பானது கோரம். இரண்டும் விருத்திகளே — அவற்றைக் கவனிப்பவன் நான்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm21" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 11</span> சைவ மரபில் (சைவ சித்தாந்தம், காஷ்மீர சைவம்) இறையருள் இறங்குதலைக் குறிக்கும் சொல்; சுவாமி நூலைக் குறிப்பிடவில்லை</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 1</span> உள் என்றும் புறம் என்றும் பிரிக்காமல் இரண்டையும் ஒன்றாகக் கவனித்திருக்கும் நிலை; உள்–வெளி எனப் பிரிக்கும் சரீரம் என்ற தடுப்புச் சுவரை உடைப்பது. சொற்பொருள்: சம் = நன்றாக, பவம் = உண்டாக்குதல்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm22" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 11</span> முந்தைய பகுதிகளில் வந்த “உற்றுநோக்குபவன்”, “I–PET” கருத்துடன் தொடர்புடையது</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 3</span> விவகாரத்துக்காக ஆத்மா எடுத்துக்கொள்ளும் பிரதிபிம்பம் — அகந்தை. அசலுக்கும் இதற்கும் வேறுபாடு தெரியாது (அசலாகவே அச்சிட்ட ரூபாய் நோட்டுபோல்); சித்தும் ஆபாசமும் ஒன்றுக்கொன்று ஒத்தாசை செய்கின்றன.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm23" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 8</span> பஞ்சதசியில் சாந்த, கோர, மூட விருத்திகள் பேசப்படுகின்றன (சுவாமி இரண்டைத்தான் சொன்னார்). சொல்வழக்கு மட்டும்; சுவாமி நூலைக் குறிப்பிடவில்லை</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 2</span> வேதாந்த சாதனையின் மூன்று படிகள் — குருவிடம் கேட்டல், கேட்டதை ஆய்ந்து தெளிதல், தெளிந்ததில் நிலைத்துத் தியானித்தல் (பிருஹதாரண்யகம் 2.4.5).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm24" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 1</span> சுவாமி இதை உபநிஷத் கருத்தாகக் குறிப்பிடுகிறார்; யோக மரபில் “சாம்பவி முத்திரை” எனவும் அறியப்படுகிறது</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 2</span> உடலுக்கு உபத்திரவம் தராத, நெடுநேரம் அசையாமல் அமர முடிகிற எந்த அமர்வும் — “ஸ்திரஸுகமாஸனம்” (பதஞ்சலி யோக சூத்திரம் 2.46).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm25" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> பஞ்சதசி — கூடஸ்ததீப பிரகரணம் (அத். 8); த்ரக்–த்ருஶ்ய விவேகம்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 9</span> நம்மைப் பிடித்திருக்கும் மூன்று பீடனங்கள் — இழப்பின் துக்கம், மயக்கம், அச்சம். இரட்டை இருப்பதால்தான் பயம்; ஒன்றே இருந்தால் சோகமும் மோகமும் இல்லை.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm26" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 3</span> பஞ்சதசி — கூடஸ்ததீப பிரகரணம் (அத். 8)</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 3</span> “நான்” என்ற விருத்தி இருந்துகொண்டுதான் இருக்கும்; ஆனால் கர்த்ருத்வம், போக்த்ருத்வம், ஞாத்ருத்வம் — செய்பவன், அனுபவிப்பவன், அறிபவன் என்ற தன்மைகள் — வெறும் சலனங்கள் என்று தெளிந்துவிட்டவன்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm27" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 2</span> பிருஹதாரண்யக உபநிஷத் 2.4.5 — “ஆத்மா வா அரே த்ரஷ்டவ்யஃ ஶ்ரோதவ்யோ மந்தவ்யோ நிதித்யாஸிதவ்யஃ”</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 12</span> அகங்காரம் பிரியும் மூன்று வடிவங்கள் — அறிபவன், செய்பவன், அனுபவிப்பவன். அந்த “நானை” மூன்றாகப் பிரியாதபடி சுத்தமாக வைத்திருப்பதே ஆத்ம சாட்சாத்காரம்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm28" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 7</span> டிரான்ஸ்கிரிப்டில் இவ்வாறு வருகிறது; “சிதாகாசம்” என்றும் கேட்கலாம் — காணொளியில் சரிபார்க்கவும். விளக்கத்தில் குறிப்பிடப்பட்ட “குடாகாசம்” டிரான்ஸ்கிரிப்டில் இல்லை</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 7</span> இதயத் தாமரைக்குள் உள்ள சிற்றாகாசமே ஆத்மா என உபாசிக்கும் வித்யை (சாந்தோக்யம் 8.1.1); அந்தச் சிற்றாகாசத்திற்குத் தகராகாசம் என்று பெயர்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm29" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 2</span> எப்படி உட்கார்ந்தால் உடலின் உபத்திரவம் இருக்காதோ, அதுவே உங்களுக்கு சுகாசனம்</p>
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 2</span> “ஸ்திரஸுகமாஸனம்” — பதஞ்சலி யோக சூத்திரம் 2.46. (“வேதம் 11 ஆசனங்களைச் சொல்கிறது” என்பதற்கான குறிப்பிட்ட மூலத்தைச் சுவாமி கூறவில்லை.)</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 6</span> ஒளிர்கின்ற அதையே பின்பற்றியே மற்ற எல்லாம் ஒளிர்கிறது; நீயே பார்க்கிறாய் — மற்ற அனைத்தும் உன்னால் பார்க்கப்படும் பொருள்கள்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm30" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 9</span> இம்மூன்றும்தான் நம்மைப் பிடித்திருக்கும் பீடனம்:</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 6</span> அதன் ஒளியால்தான் எல்லாம் விளங்குகிறது — ஸத், சித், ஆனந்தமாகிய ஒரே இருப்பே அனைத்திற்கும் இருத்தலையும், காட்சிப்படுதலையும், குணங்களையும் தருகிறது.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm31" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 3</span> “நான்” என்ற விருத்தி இருந்துகொண்டுதான் இருக்கும்; ஆனால் கர்த்ருத்வம், போக்த்ருத்வம், ஞாத்ருத்வம் போய்விட்டன — இவை வெறும் சலனங்கள் என்று தெரிகிறது</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 2</span> காண்பவன் (திருக்) — காட்சிப்பொருள் (திருஷ்யம்) என்று பிரித்தறியும் விவேகம்; காணப்படுவது எதுவும் “நான்” அல்ல.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm32" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 12</span> அத்வைதத்தில் அகங்காரத்தின் மூன்று வடிவங்களாகப் பேசப்படுவது; குறிப்பிட்ட வசனம் சுவாமி சொல்லவில்லை</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 7</span> ஆத்மா தியானிப்பதுபோல், அசைவதுபோல் தோன்றுகிறது — “போல்” என்பதே குறிப்பு; அது உண்மையில் செயற்படுவதில்லை (பிருஹதாரண்யகம் 4.3.7).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm33" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 7</span> சாந்தோக்ய உபநிஷத் 8.1.1 — “தஹ்ரம் புண்டரீகம் வேஶ்ம தஹ்ரோ’ஸ்மின்னந்தராகாஶஃ” (இதயத் தாமரையில் உள்ள சிற்றாகாசம்); பிரம்ம சூத்ரம் 1.3.14 (தகராதிகரணம்). சுவாமி மூலத்தைக் குறிப்பிடவில்லை — தொடர்புடைய இடங்கள்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 6</span> “அங்கே சூரியனும் சந்திரனும் நெருப்பும் ஒளிர்வதில்லை” — அவை ஒளிரக் காரணமான ஒளியே அது (கட உபநிஷத் 2.2.15; முண்டகம் 2.2.10).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm34" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 6</span> நீயல்லவா அனைத்தையும் பார்க்கிறாய்; மற்ற அனைத்தும் உன்னால் பார்க்கப்படும் பொருள்கள்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 5</span> சீரான சுவாசத்தால் பிராண நாடிகளின் அடைப்பை நீக்கும் தொடக்கப் பயிற்சி — குழாயில் அடைப்பு இருந்தால் அழுத்தம் கூடுவதுபோல, பிராணனிலும் அடைப்பு தீங்கு செய்யும்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm35" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 6</span> எனது இந்த இருப்பு — ஸத், சித், ஆனந்தமாகிய ஒன்றே — அனைத்திற்கும் இருத்தலையும், காட்சிப்படுதலையும், குணங்களையும் தருகிறது</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> ஒன்றுக்கொன்று சமமாக, பன்மையாக ஓடிக்கொண்டிருக்கும் உணர்வுகள்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm36" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 3</span> சாட்சி, அகங்காரம், சிதாபாசம் பற்றிய விளக்கத்திற்குத் தொடர்புடைய நூல்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 3</span> உடலில் செயற்படும் பிராணனின் ஐந்து வேறுபாடுகள் — பிராணன், அபானன், வியானன், உதானன், ஸமானன்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm37" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 2</span> “திருக்திருஷ்ய விவேகம்” — ஆதி சங்கரர் / வித்யாரண்யர்க்கு உரியதாகக் கருதப்படும் நூல்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> சூக்ஷ்மப் பஞ்சபூதங்கள் ஒன்றோடொன்று கலந்து ஸ்தூலமாகும் நிகழ்வு — ஸூக்ஷ்மம் அணுவாகி, மூலக்கூறாகி ஸ்தூலமாகிறது; இரண்டும் ஒரே பொருள், வசதிக்காகவே பிரிக்கிறோம்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm38" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 7</span> பிருஹதாரண்யக உபநிஷத் 4.3.7</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> செய்து பார்த்து, அடிவாங்கி, பாடுபட்டு அறிவது.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm39" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 6</span> கட உபநிஷத் 2.2.15; முண்டக உபநிஷத் 2.2.10; ஶ்வேதாஶ்வதர உபநிஷத் 6.14. (கீதை 15.6 — “ந தத்பாஸயதே ஸூர்யோ…” — ஒத்த கருத்து.)</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 5</span> ஒவ்வொரு அறிவின் ஊடேயும் அறியப்பட்டுக்கொண்டிருப்பது — “ப்ரதிபோதவிதிதம் மதம்” (கேன உபநிஷத் 2.4).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm40" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 5</span> ஹடயோக பிரதீபிகை போன்ற யோக நூல்களில் விளக்கப்படுவது</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> “எல்லாவற்றையும் உணர்ந்துகொண்டிருந்த உணர்வே ஆத்மா” என்று மீண்டும் அடையாளம் கண்டுகொள்வதே மோட்சம் என்னும் காஷ்மீர சைவ தர்ஶனம் (மீள் அடையாளம், recognition).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm41" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> எல்லாம் சமமாக இருக்கும் பன்மையான உணர்வுகள்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 6</span> பிரியமானது, மிகப் பிரியமானது, மிக மிகப் பிரியமானது — பிரியத்தின் படிநிலைகள்; உச்ச நிலை தன்னிடமே நிற்கிறது.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm42" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 5</span> பிரஶ்ன உபநிஷத் (மூன்றாம் பிரஶ்னம்), சாந்தோக்ய உபநிஷத் முதலியன</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 1</span> பிராணாயாமத்தின் மூன்று நிலைகள் — உள்ளிழுத்தல் (பூரகம்), உள்ளே நிறுத்தி வைத்திருத்தல் (கும்பகம்), வெளிவிடுதல் (ரேசகம்).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm43" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> பஞ்சதசி அத். 1; ஸ்ரீ சங்கரரின் “பஞ்சீகரணம்”</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> யாரோ சொன்னதைக் கேட்டு மறைமுகமாக அறிவது.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm44" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 1</span> ஒவ்வொரு படியிலும் “ஓம் நமசிவாய” என்று உள்ளிழுத்து அடி வைத்து, “ஓம் நமசிவாய” என்று வெளிவிடலாம். சபரிமலை, மருதமலை, பழனி மலை ஏறும்போதோ, வீட்டுப் படிக்கட்டு ஏறும்போதோ இப்படி மந்திரத்தையும் சுவாசத்தையும் ஒத்திசைக்கப் பழகலாம்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> மிகு உணர்வையும் பகு உணர்வையும் பார்த்துக்கொண்டிருக்கும் உணர்வு = “நான்” உணர்வு = தன்னுணர்வு; எல்லாருக்கும் பொதுவானது.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm45" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> செய்து பார்த்து, அடிவாங்கி, பாடுபட்டு அறிவது</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 2</span> மனிதனுக்குக் கட்டுக்கும் விடுதலைக்கும் காரணம் மனமே — “மன ஏவ மனுஷ்யாணாம் காரணம் பந்தமோக்ஷயோஃ” (அம்ருதபிந்து உபநிஷத் 2).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm46" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 5</span> கேன உபநிஷத் 2.4 — “ப்ரதிபோதவிதிதம் மதம்” (ஒவ்வொரு அறிவிலும் அறியப்படுவது). சுவாமி மூலத்தைக் குறிப்பிடவில்லை; தொடர்புடைய இடம்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 7</span> “நான் பிரம்மத்தை மறுக்காதிருக்கட்டும், பிரம்மம் என்னை மறுக்காதிருக்கட்டும்” என வேண்டும் சாந்தி மந்திரப் பிரார்த்தனை.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm47" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> காஷ்மீர சைவ மரபின் “மீள் அடையாளம்” (recognition) தர்ஶனம் — உத்பலதேவரின் ஈஶ்வர பிரத்யபிஜ்ஞா காரிகை, அபினவகுப்தரின் விளக்கங்கள்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> எண்ணம்–உணர்ச்சி–உணர்வுகளில் (P–E–T) எது அப்போது தூக்கலாக, மேலோங்கி நிற்கிறதோ அது.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm48" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 1</span> பிராணாயாம சொற்கள் — ஹடயோக பிரதீபிகை போன்ற யோக நூல்களில் விளக்கப்படுபவை</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> ஆணவம், கன்மம், மாயை என்ற மூன்று மலங்கள் என்னும் சைவ சித்தாந்தக் கோட்பாடு. அவற்றைக் கர்மத்தால் அல்ல, ஞானத்தால்தான் நீக்க வேண்டும் என்பது சுவாமியின் அத்வைதப் பார்வை.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm49" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> யாரோ சொன்னதைக் கேட்டு (மறைமுகமாக)</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 12</span> நம் உள்ளுணர்வே மூன்றாவது கண்; நெற்றிப் பொட்டில் மனதைக் குவிக்கும்போது அது இன்னொரு கண்ணாக — மனக்கண்ணாக — இருக்கும்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm50" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> மிகு உணர்வையும் பகு உணர்வையும் பார்க்கும் உணர்வு = “நான்” உணர்வு = தன்னுணர்வு</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 8</span> எந்த விசேஷமும் இல்லாத தூய உணர்வு; அது எப்பொழுதும் தன்னுடையதாக, தானாகவே இருப்பதால் ஸ்வ ரஸம் (தன் உணர்வு) — சுவாமியின் சொல்லில் “சுவாரஸ்யம்”.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm51" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 6</span> கேன உபநிஷத் 2.4</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 8</span> ரஸத்தின் போலித் தோற்றம் — உணர்வு நெகிழ்வோ இறுக்கமோ அடையும் அகங்கார எழுச்சி. அப்போது ஒரே கேள்வி: “இது யாருக்கு? எனக்கு. நான் யார்?”</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm52" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 11</span> ஜப மரபில் வாசிகம், உபாம்சு, மானசம் என்ற மூன்று நிலைகள் பேசப்படுகின்றன — இங்கே மூன்று சுற்றுகளும் மனதிற்குள்; ஒப்பீடு என் பரிந்துரை</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 8</span> தியான ஆனந்தத்தையே சுவைத்து “இதுவே எப்பொழுதும் இருக்கவேண்டும்” என்று ஆசைப்படுதல் — சமாதியின் தடைகளில் ஒன்று.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm53" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 2</span> “மன ஏவ மனுஷ்யாணாம் காரணம் பந்தமோக்ஷயோஃ” — அம்ருதபிந்து உபநிஷத் 2. சுவாமி மூலத்தைக் குறிப்பிடவில்லை; இது தொடர்புடைய மூலம்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 8</span> பாகவதம் 10.29–33-ல் வரும் ராஸம்; சுவாமி இதைத் தனி உணர்வோடு — ஸ்வ ரஸத்தோடு — கலந்திருக்கும் நிலைக்கான உவமையாக விளக்குகிறார்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm54" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 2</span> தத்துவபோதம், பஞ்சதசி (முதல் அத்தியாயம்) போன்ற வேதாந்த நூல்களில் விளக்கப்படுவது</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 11</span> ஜபத்தின் மூன்று நிலைகள் — வெளியே ஒலித்துச் சொல்லுதல், மெல்ல முணுமுணுத்தல், மனதிற்குள்ளேயே சொல்லுதல்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm55" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 7</span> “ஆப்யாயந்து மமாங்கானி…” சாந்தி மந்திரம் (கேன, சாந்தோக்ய உபநிஷத்துகளின் சாந்தி பாடம்)</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 8</span> பக்தியில் இறைவனோடு கொள்ளும் உறவு நிலைகள் — தாய்மை, நட்பு, அடிமை, காதல்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm56" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> P–E–Tஇல் எது தூக்கலாக (மேலோங்கி) இருக்கிறதோ அது</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> பரமாத்மா ஒன்று, ஜீவாத்மாக்கள் பல — “பொதுவில் ஒன்று, சிறப்பில் வேறு” என்னும் நிலைப்பாடு (சுவாமியின் விளக்கம்).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm57" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> சைவ சித்தாந்தக் கோட்பாடு (எ.கா. சிவஞானபோதம்). சைவ சித்தாந்தம், விசிஷ்டாத்வைதம், ஆபிரகாமிய மதங்கள், பௌத்தம் பற்றிய மதிப்பீடுகள் சுவாமியின் அத்வைதப் பார்வை; அந்தந்த மரபினர் தம் நிலைப்பாட்டை வேறுவிதமாக விளக்குவர்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 2</span> “இருவரையும் சேர்ந்தே காக்கட்டும், சேர்ந்தே ஊட்டட்டும், ஒருவரை ஒருவர் வெறுக்காதிருப்போம்” என வேண்டும் கிருஷ்ண யஜுர்வேத சாந்தி மந்திரம்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm58" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 12</span> சிவனின் நெற்றிக்கண் மரபு; சுவாமி இதை “உள்ளுணர்வு / மனக்கண்” என்று விளக்குகிறார்</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 9</span> மயக்கத்தால் நினைவு கலங்குதல் — “ஸம்மோஹாத் ஸ்ம௃திவிப்ரமஃ” (பகவத் கீதை 2.63).</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm59" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 4</span> சுவாமி இதை “வேதம் சொல்கிறது” என்று மேற்கோள் காட்டுகிறார்; குறிப்பிட்ட நூல் சொல்லப்படவில்லை. இதைப் போன்ற வரி: த்ரக்–த்ருஶ்ய விவேகம் 30 — “தேஹாபிமானே கலிதே விஜ்ஞாதே பரமாத்மனி ॥ யத்ர யத்ர மனோ யாதி தத்ர தத்ர ஸமாதயஃ ॥” (இறுதிச் சொல் வேறுபடுகிறது; சரிபார்த்துக்கொள்ளவும்)</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 7</span> எல்லாவற்றையும் கவனிப்பவனைக் கவனித்து, கண்டவனிலேயே அமர்ந்துவிடுதல் — “ததா த்ரஷ்டுஃ ஸ்வரூபே’வஸ்தானம்” (யோக சூத்ரம் 1.3). த்ரஷ்டா = பார்ப்பவன்; அவஸ்தானம் = அதில், சொந்த வீட்டில், இருத்தல். அதன்பிறகு மனம் வெளியே போனாலும் சீக்கிரம் திரும்பும்.</p>
 </section>
 
 <section class="vs-note vs-hidden" id="vsterm60" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 7</span> சுவாமியின் விளக்கம்; மூலம் குறிப்பிடப்படவில்லை</p>
-</section>
-
-<section class="vs-note vs-hidden" id="vsterm61" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 8</span> தைத்திரீய உபநிஷத் 2.7 — “ரஸோ வை ஸஃ, ரஸம் ஹ்யேவாயம் லப்த்வா’நந்தீ பவதி”. சுவாமி மூலத்தைச் சொல்லவில்லை — தொடர்புடைய இடம்</p>
-</section>
-
-<section class="vs-note vs-hidden" id="vsterm62" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 8</span> வடமொழி அலங்கார சாஸ்திரத்தின் சொல்; சுவாமி இதை வேதாந்தப் பொருளில் பயன்படுத்துகிறார்</p>
-</section>
-
-<section class="vs-note vs-hidden" id="vsterm63" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 8</span> மாண்டூக்ய காரிகை 3.45 (“நாஸ்வாதயேத் ஸுகம் தத்ர”); வேதாந்தஸாரம் — சமாதியின் நான்கு தடைகள் (லயம், விக்ஷேபம், கஷாயம், ரஸாஸ்வாதம்). இவை என் பரிந்துரை; “ரஸாஸ்வாத மதம்” என்பது சுவாமியின் சொல்; அதன் மூலம் குறிப்பிடப்படவில்லை</p>
-</section>
-
-<section class="vs-note vs-hidden" id="vsterm64" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 8</span> ஸ்ரீமத் பாகவதம் 10.29–33 (ராஸ பஞ்சாத்யாயீ). கணவர்கள் தம் மனைவியர் அருகிலேயே இருப்பதாக உணர்ந்தது 10.33.37–38-ல். சுவாமி கதையைத் தம் நடையில் சொல்கிறார்; விவரங்கள் மூலத்திலிருந்து வேறுபடலாம்</p>
-</section>
-
-<section class="vs-note vs-hidden" id="vsterm65" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 8</span> பக்தி மரபின் வகைப்பாடு (எ.கா. ரூப கோஸ்வாமியின் பக்திரஸாம்ருதசிந்து) — என் பரிந்துரை</p>
-</section>
-
-<section class="vs-note vs-hidden" id="vsterm66" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> பரமாத்மா ஒன்று, ஜீவாத்மாக்கள் பல — “பொதுவில் ஒன்று, சிறப்பில் வேறு”. உவமை: அவரை, பீன்ஸ், கொத்தவரை, சீயக்காய், பட்டாணி — எல்லாம் “பாடு” (நெற்று) வகை, ஒரே குடும்பம் (Leguminosae); ஆனால் சுவையில் வேறு வேறு. இது அனுபவத்துக்கும் யுக்திக்கும் பொருந்தும்</p>
-</section>
-
-<section class="vs-note vs-hidden" id="vsterm67" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 10</span> சுவாமி மாண்டூக்யத்தைக் குறிப்பிடுகிறார். மாண்டூக்யம் 5-ல் உள்ள சொல் “ப்ரஜ்ஞானகன” — இதைத்தான் குறிக்கிறாரா என்று காணொளியில் சரிபார்க்கவும்</p>
-</section>
-
-<section class="vs-note vs-hidden" id="vsterm68" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 6</span> பஞ்சதசி — ஆத்மானந்த பிரகரணம் (அத். 12) இதை விரிவாகவும் ஆராய்கிறது — தொடர்புடைய இடம்; சுவாமி மூலத்தைக் குறிப்பிடவில்லை</p>
-</section>
-
-<section class="vs-note vs-hidden" id="vsterm69" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 3</span> கிருஷ்ண யஜுர்வேத சாந்தி பாடம் (தைத்திரீய, கட உபநிஷத்துகள்)</p>
-</section>
-
-<section class="vs-note vs-hidden" id="vsterm70" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 9</span> பகவத் கீதை 2.63 (“க்ரோதாத் பவதி ஸம்மோஹஃ ஸம்மோஹாத் ஸ்ம௃திவிப்ரமஃ”). டிரான்ஸ்கிரிப்டில் “அவர் அண்ணன்” என்று வருவது “நம் கண்ணன்” என்று எடுத்துக்கொண்டேன் — காணொளியில் சரிபார்க்கவும்</p>
-</section>
-
-<section class="vs-note vs-hidden" id="vsterm71" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 7</span> அவஸ்தானம் = சொந்த வீடு; ஸ்தானம் = இருப்பிடம். அதன்பிறகு மனதைத் துரத்திவிட்டாலும் வெளியே போகாது; போனாலும் சீக்கிரம் திரும்பும்</p>
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 7</span> ஒத்த சொல் — யோக சூத்ரம் 1.3 “ததா த்ரஷ்டுஃ ஸ்வரூபே’வஸ்தானம்” (என் பரிந்துரை)</p>
-</section>
-
-<section class="vs-note vs-hidden" id="vsterm72" aria-hidden="true">
-  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 1</span> “ஹரே ராம ஹரே ராம ராம ராம ஹரே ஹரே / ஹரே கிருஷ்ண ஹரே கிருஷ்ண கிருஷ்ண கிருஷ்ண ஹரே ஹரே” — பாரம்பரியமாக கலிசந்தரண உபநிஷத்தில் (கிருஷ்ண யஜுர்வேதம்) இடம்பெறுவது. (ஒலிப்பதிவில் உபநிஷத்தின் பெயர் “வஜ்ரசூசிக” எனக் கேட்கிறது; இந்த மந்திரம் பொதுவாகக் கலிசந்தரண உபநிஷத்தோடு இணைக்கப்படுகிறது — சரிபார்த்துக்கொள்ளவும்.)</p>
+  <p class="vs-term__sense"><span class="vs-term__cls">பகுதி 1</span> கலியுகத்தில் நாம சங்கீர்த்தனமாகப் பாடப்படும் பதினாறு பெயர்களைக் கொண்ட மந்திரம்; இதே மெட்டில் நேரம் கிடைக்கும்போதெல்லாம் பாடிக்கொண்டிருப்பதே மந்திர ஜபமாகிறது.</p>
 </section>
 
 </div>
