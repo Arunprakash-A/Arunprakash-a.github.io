@@ -11,6 +11,18 @@ aside:
 excerpt: "சுவாமி சங்கரானந்தா அவர்களின் வகுப்புகளில் விளக்கப்பட்ட 186 சொற்கள், ஒரு கோளத்தின் மேல் புள்ளிகளாக. ஒரு சொல்லைத் தட்டினால் அதனுடன் தொடர்புள்ள சொற்கள் விரிகின்றன."
 ---
 
+<style>
+/* The theme's body face (Source Serif 4) carries no Tamil, so the browser is
+   left to pick a fallback run by run. Name a Tamil face outright instead. */
+.tg-post, .tg-post p, .tg-post li, .tg-post h2 {
+  font-family: 'Noto Sans Tamil', 'Latha', 'Nirmala UI', system-ui, sans-serif;
+}
+.tg-post p, .tg-post li { line-height: 1.85; }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<div class="tg-post" markdown="1">
+
 வேதாந்தம் கற்கும்போது சொற்கள் தனித்தனியே வருவதில்லை. **அவித்யை** என்று கேட்டால்
 உடனே **ஆவரணம்**, **விக்ஷேபம்** வருகின்றன; **விவேகம்** என்றால் **வைராக்கியம்**
 தொடர்கிறது; **பராவித்யா** என்பதை **அபராவித்யா**வுடன் வைத்தே புரிந்துகொள்ள
@@ -75,3 +87,5 @@ window.addEventListener("message", function (e) {
 
 இக்கட்டுரையையும் எனது குரு **ஸ்ரீ சங்கரானந்தா** அவர்களின் திருவடிகளில்
 சமர்ப்பிக்கிறேன்.
+
+</div>
