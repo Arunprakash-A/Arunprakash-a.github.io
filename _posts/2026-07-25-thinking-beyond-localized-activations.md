@@ -17,6 +17,8 @@ the weights around it. The function itself never adapts.
 
 <!--more-->
 
+*A note on this post: the prose here was drafted in part with AI assistance. These write-ups are first of all notes to myself — summaries of findings I want to be able to come back to later. The research itself is not AI-generated: every experiment, number and graph comes from runs I actually performed.*
+
 I've been running a long series of experiments that pokes at that assumption
 directly: what if, instead of every layer reaching for its own fixed
 function, the *entire network* shared one single nonlinearity — and that

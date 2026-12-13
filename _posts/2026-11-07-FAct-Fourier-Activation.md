@@ -21,6 +21,8 @@ activation costs five numbers rather than five numbers per neuron.
 
 <!--more-->
 
+*A note on this post: the prose here was drafted in part with AI assistance. These write-ups are first of all notes to myself — summaries of findings I want to be able to come back to later. The research itself is not AI-generated: every experiment, number and graph comes from runs I actually performed.*
+
 *The approximation section below carries an interactive applet. It is also available
 as a [standalone page](/visualizations/FAct-Fourier-Activation/gelu-fourier-approximation.html)
 if you would like a larger view.*

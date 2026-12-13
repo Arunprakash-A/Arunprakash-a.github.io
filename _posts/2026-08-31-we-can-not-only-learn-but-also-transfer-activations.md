@@ -17,6 +17,8 @@ curves, it can be frozen after training and installed in a *different* network.
 
 <!--more-->
 
+*A note on this post: the prose here was drafted in part with AI assistance. These write-ups are first of all notes to myself — summaries of findings I want to be able to come back to later. The research itself is not AI-generated: every experiment, number and graph comes from runs I actually performed.*
+
 *Some of the evidence below is also available as an interactive page — hover a
 cell for its numbers, isolate a curve, switch datasets. Links sit in the sections
 they belong to; the first is the
