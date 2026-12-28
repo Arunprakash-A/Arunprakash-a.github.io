@@ -16,8 +16,8 @@ excerpt: "Class-wise notes from Swami Sankarananda's Vedanta Saram discourse (At
 <p class="vs-lead"><strong>Vedanta Sara</strong> — class-wise notes from the ongoing
 discourse by <strong>Swami Sankarananda</strong> of
 <a href="https://www.youtube.com/@AtmaVidyalayam" target="_blank" rel="noopener">Atma Vidyalayam</a>.
-Each card below is one class; tap it to open that class's full notes. This set grows as the
-discourse continues.</p>
+Start with a <strong>poster</strong> for a one-screen summary of any class, or open a
+<strong>class card</strong> for the full notes. This set grows as the discourse continues.</p>
 
 <details class="vs-gloss">
   <summary class="vs-gloss__head">சொல்லடைவு — 181 சொற்கள் <span class="vs-gloss__hint">(வகுப்பு வரிசையில்; ஒரு சொல்லைத் தட்டினால் சுவாமி அளித்த விளக்கம் தோன்றும்)</span></summary>
@@ -387,6 +387,237 @@ discourse continues.</p>
   </div>
 </details>
 
+<h2 class="vs-group__head">சுவரொட்டிகள் <span class="vs-group__hint">(ஒவ்வொரு வகுப்பும் ஒரே பார்வையில் — எண்ணைத் தட்டினால் அந்த வகுப்பின் சுவரொட்டி திறக்கும்)</span></h2>
+
+<div class="vs-pgrid">
+  <button class="vs-pcard" type="button" data-note="vsposter1"
+    data-title="வகுப்பு 1 — மங்களாசரணம்"
+    data-byline="சுவரொட்டி · Oct 13, 2026">
+    <span class="vs-pcard__no">1</span>
+    <span class="vs-pcard__topic">மங்களாசரணம்</span>
+    <span class="vs-pcard__meta">ஸ்லோகங்கள் 1–3</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter2"
+    data-title="வகுப்பு 2 — பிரமாணம் – அறிவு தரும் சாதனம்"
+    data-byline="சுவரொட்டி · Oct 15, 2026">
+    <span class="vs-pcard__no">2</span>
+    <span class="vs-pcard__topic">பிரமாணம் – அறிவு தரும் சாதனம்</span>
+    <span class="vs-pcard__meta">ஸ்லோகங்கள் 4–8</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter3"
+    data-title="வகுப்பு 3 — உபாசனை – மனதால் செய்யும் கர்மம்"
+    data-byline="சுவரொட்டி · Oct 20, 2026">
+    <span class="vs-pcard__no">3</span>
+    <span class="vs-pcard__topic">உபாசனை – மனதால் செய்யும் கர்மம்</span>
+    <span class="vs-pcard__meta">Oct 20, 2026</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter4"
+    data-title="வகுப்பு 4 — நூலின் அமைப்பு"
+    data-byline="சுவரொட்டி · Oct 22, 2026">
+    <span class="vs-pcard__no">4</span>
+    <span class="vs-pcard__topic">நூலின் அமைப்பு</span>
+    <span class="vs-pcard__meta">பகுதிகள் 13–17</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter5"
+    data-title="வகுப்பு 5 — சமாதி ஷட்கம், சமம்"
+    data-byline="சுவரொட்டி · Oct 23, 2026">
+    <span class="vs-pcard__no">5</span>
+    <span class="vs-pcard__topic">சமாதி ஷட்கம், சமம்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 18–22</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter6"
+    data-title="வகுப்பு 6 — உபரதி – மூன்று விளக்கங்கள்"
+    data-byline="சுவரொட்டி · Oct 27, 2026">
+    <span class="vs-pcard__no">6</span>
+    <span class="vs-pcard__topic">உபரதி – மூன்று விளக்கங்கள்</span>
+    <span class="vs-pcard__meta">பகுதி 22</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter7"
+    data-title="வகுப்பு 7 — சமாதானம்"
+    data-byline="சுவரொட்டி · Oct 29, 2026">
+    <span class="vs-pcard__no">7</span>
+    <span class="vs-pcard__topic">சமாதானம்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 23–24</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter8"
+    data-title="வகுப்பு 8 — முமுக்ஷுத்வம்: கால-தேச-வஸ்து பந்தம்"
+    data-byline="சுவரொட்டி · Oct 30, 2026">
+    <span class="vs-pcard__no">8</span>
+    <span class="vs-pcard__topic">முமுக்ஷுத்வம்: கால-தேச-வஸ்து பந்தம்</span>
+    <span class="vs-pcard__meta">Oct 30, 2026</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter9"
+    data-title="வகுப்பு 9 — முமுக்ஷுத்வம்: தீவிர இச்சையே தியாகத்தின் காரணம்"
+    data-byline="சுவரொட்டி · Nov 3, 2026">
+    <span class="vs-pcard__no">9</span>
+    <span class="vs-pcard__topic">முமுக்ஷுத்வம்: தீவிர இச்சையே தியாகத்தின்…</span>
+    <span class="vs-pcard__meta">பகுதிகள் 25–30</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter10"
+    data-title="வகுப்பு 10 — குருவின் அவசியம்"
+    data-byline="சுவரொட்டி · Nov 5, 2026">
+    <span class="vs-pcard__no">10</span>
+    <span class="vs-pcard__topic">குருவின் அவசியம்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 30–33</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter11"
+    data-title="வகுப்பு 11 — வஸ்துவுக்கான பிரமாணங்கள்"
+    data-byline="சுவரொட்டி · Nov 6, 2026">
+    <span class="vs-pcard__no">11</span>
+    <span class="vs-pcard__topic">வஸ்துவுக்கான பிரமாணங்கள்</span>
+    <span class="vs-pcard__meta">பகுதி 34</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter12"
+    data-title="வகுப்பு 12 — அஜ்ஞானம்: ஞானாபாவம் அல்ல, மித்யா"
+    data-byline="சுவரொட்டி · Nov 10, 2026">
+    <span class="vs-pcard__no">12</span>
+    <span class="vs-pcard__topic">அஜ்ஞானம்: ஞானாபாவம் அல்ல, மித்யா</span>
+    <span class="vs-pcard__meta">பகுதி 35</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter13"
+    data-title="வகுப்பு 13 — அவித்யை: மறைக்கப்பட்ட அறிவுணர்வு"
+    data-byline="சுவரொட்டி · Nov 12, 2026">
+    <span class="vs-pcard__no">13</span>
+    <span class="vs-pcard__topic">அவித்யை: மறைக்கப்பட்ட அறிவுணர்வு</span>
+    <span class="vs-pcard__meta">பகுதிகள் 35–38</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter14"
+    data-title="வகுப்பு 14 — அஞ்ஞானம்: &#x27;இன்மை&#x27; அல்ல, &#x27;மறைப்பு&#x27;"
+    data-byline="சுவரொட்டி · Nov 13, 2026">
+    <span class="vs-pcard__no">14</span>
+    <span class="vs-pcard__topic">அஞ்ஞானம்: &#x27;இன்மை&#x27; அல்ல, &#x27;மறைப்பு&#x27;</span>
+    <span class="vs-pcard__meta">பகுதிகள் 34–35</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter15"
+    data-title="வகுப்பு 15 — AI &amp; Robotic basic rules · அஞ்ஞான விசாரம்"
+    data-byline="சுவரொட்டி · Nov 19, 2026">
+    <span class="vs-pcard__no">15</span>
+    <span class="vs-pcard__topic">AI &amp; Robotic basic rules · அஞ்ஞான விசாரம்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 35–37</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter16"
+    data-title="வகுப்பு 16 — மரண பயம் ஏன்?"
+    data-byline="சுவரொட்டி · Nov 20, 2026">
+    <span class="vs-pcard__no">16</span>
+    <span class="vs-pcard__topic">மரண பயம் ஏன்?</span>
+    <span class="vs-pcard__meta">பகுதிகள் 36–37</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter17"
+    data-title="வகுப்பு 17 — அஞ்ஞான விசாரம்"
+    data-byline="சுவரொட்டி · Nov 20, 2026">
+    <span class="vs-pcard__no">17</span>
+    <span class="vs-pcard__topic">அஞ்ஞான விசாரம்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 37–39</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter18"
+    data-title="வகுப்பு 18 — உபாதி ஊடகம் ஓம் மாயா"
+    data-byline="சுவரொட்டி · Nov 26, 2026">
+    <span class="vs-pcard__no">18</span>
+    <span class="vs-pcard__topic">உபாதி ஊடகம் ஓம் மாயா</span>
+    <span class="vs-pcard__meta">பகுதி 38</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter19"
+    data-title="வகுப்பு 19 — God&#x27;s database · சமஷ்டி வியஷ்டி"
+    data-byline="சுவரொட்டி · Dec 1, 2026">
+    <span class="vs-pcard__no">19</span>
+    <span class="vs-pcard__topic">God&#x27;s database · சமஷ்டி வியஷ்டி</span>
+    <span class="vs-pcard__meta">Dec 1, 2026</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter20"
+    data-title="வகுப்பு 20 — உபாதி விசாரம்"
+    data-byline="சுவரொட்டி · Dec 1, 2026">
+    <span class="vs-pcard__no">20</span>
+    <span class="vs-pcard__topic">உபாதி விசாரம்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 34–39</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter21"
+    data-title="வகுப்பு 21 — சமஸ்டி - வியஷ்டி"
+    data-byline="சுவரொட்டி · Dec 4, 2026">
+    <span class="vs-pcard__no">21</span>
+    <span class="vs-pcard__topic">சமஸ்டி - வியஷ்டி</span>
+    <span class="vs-pcard__meta">Dec 4, 2026</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter22"
+    data-title="வகுப்பு 22 — அண்டமும் பிண்டமும்"
+    data-byline="சுவரொட்டி · Dec 4, 2026">
+    <span class="vs-pcard__no">22</span>
+    <span class="vs-pcard__topic">அண்டமும் பிண்டமும்</span>
+    <span class="vs-pcard__meta">Dec 4, 2026</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter23"
+    data-title="வகுப்பு 23 — சமஷ்டி வியஷ்டி அஞ்ஞான விசாரம்"
+    data-byline="சுவரொட்டி · Dec 4, 2026">
+    <span class="vs-pcard__no">23</span>
+    <span class="vs-pcard__topic">சமஷ்டி வியஷ்டி அஞ்ஞான விசாரம்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 40–45</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter24"
+    data-title="வகுப்பு 24 — அஞ்ஞானம், மாயை — ஈஸ்வரனும் ஜீவனும்"
+    data-byline="சுவரொட்டி · Dec 14, 2026">
+    <span class="vs-pcard__no">24</span>
+    <span class="vs-pcard__topic">அஞ்ஞானம், மாயை — ஈஸ்வரனும் ஜீவனும்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 40–45</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter25"
+    data-title="வகுப்பு 25 — சமஸ்டி வியஷ்டி அஞ்ஞானம்"
+    data-byline="சுவரொட்டி · Dec 14, 2026">
+    <span class="vs-pcard__no">25</span>
+    <span class="vs-pcard__topic">சமஸ்டி வியஷ்டி அஞ்ஞானம்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 46–49</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter26"
+    data-title="வகுப்பு 26 — துரியமும் மகாவாக்கியமும் — வாச்யார்த்தம், லக்ஷ்யார்த்தம்"
+    data-byline="சுவரொட்டி · Dec 14, 2026">
+    <span class="vs-pcard__no">26</span>
+    <span class="vs-pcard__topic">துரியமும் மகாவாக்கியமும் — வாச்யார்த்தம்…</span>
+    <span class="vs-pcard__meta">பகுதிகள் 51–52</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter27"
+    data-title="வகுப்பு 27 — மனம் — தானே மாறிக்கொள்ளும் ஜடக் கருவி"
+    data-byline="சுவரொட்டி · Dec 22, 2026">
+    <span class="vs-pcard__no">27</span>
+    <span class="vs-pcard__topic">மனம் — தானே மாறிக்கொள்ளும் ஜடக் கருவி</span>
+    <span class="vs-pcard__meta">பகுதிகள் 53–54</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter28"
+    data-title="வகுப்பு 28 — சமஷ்டி வியஷ்டி அஞ்ஞானம்"
+    data-byline="சுவரொட்டி · Dec 22, 2026">
+    <span class="vs-pcard__no">28</span>
+    <span class="vs-pcard__topic">சமஷ்டி வியஷ்டி அஞ்ஞானம்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 53–56</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter29"
+    data-title="வகுப்பு 29 — சிருஷ்டி கிரமம்"
+    data-byline="சுவரொட்டி · Dec 22, 2026">
+    <span class="vs-pcard__no">29</span>
+    <span class="vs-pcard__topic">சிருஷ்டி கிரமம்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 57–58</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter30"
+    data-title="வகுப்பு 30 — பிராணன் - சூட்சும சரீரம்"
+    data-byline="சுவரொட்டி · Dec 22, 2026">
+    <span class="vs-pcard__no">30</span>
+    <span class="vs-pcard__topic">பிராணன் - சூட்சும சரீரம்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 59–62</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter31"
+    data-title="வகுப்பு 31 — சூட்சும சரீரம் விளக்கம்"
+    data-byline="சுவரொட்டி · Dec 24, 2026">
+    <span class="vs-pcard__no">31</span>
+    <span class="vs-pcard__topic">சூட்சும சரீரம் விளக்கம்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 61–66</span>
+  </button>
+  <button class="vs-pcard" type="button" data-note="vsposter32"
+    data-title="வகுப்பு 32 — பிராண விசாரம்"
+    data-byline="சுவரொட்டி · Dec 25, 2026">
+    <span class="vs-pcard__no">32</span>
+    <span class="vs-pcard__topic">பிராண விசாரம்</span>
+    <span class="vs-pcard__meta">பகுதிகள் 75–78</span>
+  </button>
+</div>
+
+<h2 class="vs-group__head">வகுப்புக் குறிப்புகள் <span class="vs-group__hint">(முழுக் குறிப்புகள் — ஒரு அட்டையைத் தட்டினால் அந்த வகுப்பு திறக்கும்)</span></h2>
+
 <div class="vs-grid">
   <button class="vs-card" type="button" data-note="vs1"
     data-title="வேதாந்த சாரம் (Vedanta Sara) – வகுப்பு 1 குறிப்புகள்"
@@ -600,7 +831,7 @@ discourse continues.</p>
     data-byline="Dec 14, 2026 · @Arun">
     <span class="vs-card__badge">வகுப்பு 24</span>
     <span class="vs-card__date">Dec 14, 2026</span>
-    <span class="vs-card__summary">2. சேகரிப்பு (பரிக்ரஹம்), உணவு தேடல் (foraging) — வேட்டையாடிச் சேகரித்த காலத்தில் ஆற்றல் மிகுந்த உணவின் மீது விருப்பம். இன்று அதே உள்ளுணர்வு இனிப்பு, மாவுச்சத்து, எண்ணெய், உப்பு என உயர் கலோரி உணவை நோக்கித் தள்ளுகிறது — உடல்பருமனுக்குக் காரணம். அணில் கொட்டைகளைப் புதைப்பது, நாய் எலும்பைப் பதுக்குவது, மனிதன் நாணயம், ஸ்டாம்ப், நிலம் சேர்ப்பது.</span>
+    <span class="vs-card__summary">அவஸ்துவுக்கு மூன்று பெயர்கள்: மாயை, அஞ்ஞானம், த்ரிகுணாத்மிகா. ஸ்ருஷ்டி செய்யும்போது அதே மாயை ‘ப்ரக்ருதி’.</span>
     <span class="vs-card__chips"><span class="vs-chip">1. அஞ்ஞானம், மாயை — ஈஸ்வரனும் ஜீவனும்</span><span class="vs-chip">2. ப்ராஜ்ஞன், கண்ணாடி உவமை, ‘நான்’ என்ற உணர்வு</span><span class="vs-chip">3. வ்யஷ்டி அஞ்ஞானத்துக்குள் என்ன இருக்கிறது? — அடிப்படை உள்ளுணர்வுகள்</span><span class="vs-chip">குறிப்புகள் மற்றும் சரிபார்ப்பு</span></span>
     <span class="vs-card__cta">படிக்க →</span>
   </button>
@@ -7527,6 +7758,815 @@ discourse continues.</p>
 <p>காணொளி: <a href="https://www.youtube.com/watch?v=WbjGkpOJJCA">32 வேதாந்த ஸாரம் | சுவாமி சங்கரானந்தா | பிராண விசாரம் | 25-12-2026</a></p>
 </section>
 
+<section class="vs-note vs-hidden" id="vsposter1" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 1</span>
+  </div>
+  <h3 class="vs-poster__topic">மங்களாசரணம்</h3>
+  <p class="vs-poster__meta">Oct 13, 2026 · ஸ்லோகங்கள் 1–3</p>
+  <p class="vs-poster__thesis">வேதாந்த சாரம் வேதாந்தத்தின் &quot;ரசத்தை&quot; முழுமையாகத் தரும் சிறிய நூல்; இதை எழுதியவர் சதானந்தர்.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">வாக்கும் மனமும் எட்டாதது – ஏன்?</li>
+    <li class="vs-poster__point">ஸ்லோகம் 2: குரு வந்தனம்</li>
+    <li class="vs-poster__point">ஸ்லோகம் 3: வேதாந்தம் என்றால் என்ன</li>
+    <li class="vs-poster__point">உபநிஷத் என்ற சொல்லின் பொருள்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">அகண்டம்</span><span class="vs-ptag">சச்சிதானந்தம்</span><span class="vs-ptag">அவாங்மனஸகோசரம்</span><span class="vs-ptag">ஆத்மானம்</span><span class="vs-ptag">அகிலாதாரம்</span><span class="vs-ptag">அபீஷ்ட ஸித்தயே</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=GfxpqPUqPyw" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter2" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 2</span>
+  </div>
+  <h3 class="vs-poster__topic">பிரமாணம் – அறிவு தரும் சாதனம்</h3>
+  <p class="vs-poster__meta">Oct 15, 2026 · ஸ்லோகங்கள் 4–8</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பு அனுபந்த சதுஷ்டயத்திலிருந்து அதிகாரி லட்சணம் வரை, அதிகாரிக்குரிய கர்மங்கள் வரை செல்கிறது.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">ஸ்லோகம் 4–5: அனுபந்த சதுஷ்டயம்</li>
+    <li class="vs-poster__point">ஸ்லோகம் 6: அதிகாரி லட்சணம்</li>
+    <li class="vs-poster__point">காமிய மற்றும் நிஷித்த கர்மம் – விடுவிக்க வேண்டியவை</li>
+    <li class="vs-poster__point">நித்திய கர்மம் மற்றும் பஞ்சமகா யக்ஞம்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">சப்த பிரமாணம்</span><span class="vs-ptag">அனுபந்தம்</span><span class="vs-ptag">சித்த சுத்தி (மனத்தூய்மை)</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=QOvQGQsyH7U" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter3" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 3</span>
+  </div>
+  <h3 class="vs-poster__topic">உபாசனை – மனதால் செய்யும் கர்மம்</h3>
+  <p class="vs-poster__meta">Oct 20, 2026</p>
+  <p class="vs-poster__thesis">கர்மங்களைத் தெரிந்தெடுத்துச் செய்வதன் நோக்கம்: மனம் பக்குவப்பட்டு வைராக்கியமும் விவேகமும் வருவது.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">மீள்பார்வை: கர்மங்களும் வைராக்கியமும்</li>
+    <li class="vs-poster__point">ஸ்லோகம்: சகுண பிரம்ம மானச வ்யாபாரம்</li>
+    <li class="vs-poster__point">தஜ்ஜலான் – குவாண்டம் உவமையுடன்</li>
+    <li class="vs-poster__point">உபாசனையின் பலன்கள்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">விவேகம்</span><span class="vs-ptag">மனத் தொற்று</span><span class="vs-ptag">மானச வ்யாபாரம்</span><span class="vs-ptag">வித்யாக்கள்</span><span class="vs-ptag">ஸர்வம்</span><span class="vs-ptag">கலு</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=n1-QHkvhZNA" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter4" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 4</span>
+  </div>
+  <h3 class="vs-poster__topic">நூலின் அமைப்பு</h3>
+  <p class="vs-poster__meta">Oct 22, 2026 · பகுதிகள் 13–17</p>
+  <p class="vs-poster__thesis">வேதாந்த சாரம் 227 பகுதிகள் கொண்ட உரைநடை நூல் (முதல் இரண்டு மட்டும் ஸ்லோகங்கள்); சம்பிரதாய குருநாதர்கள் அதை ஆறு அத்தியாயங்களாகப் பிரித்துள்ளனர்.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">பகுதி 13–14: கர்மம், உபாசனையின் பலன்கள்</li>
+    <li class="vs-poster__point">பகுதி 15–16: சாதன சதுஷ்டயம், விவேகம்</li>
+    <li class="vs-poster__point">விவேகத்தின் பலன்</li>
+    <li class="vs-poster__point">பகுதி 17: வைராக்கியம் – பற்றின்மை</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">புத்தியின் மாசு – மோகம்</span><span class="vs-ptag">சித்த நைஶ்சல்யம்</span><span class="vs-ptag">சத்திய லோகம்</span><span class="vs-ptag">விஞ்ஞானம்</span><span class="vs-ptag">இஹ (இவ்வுலகம்)</span><span class="vs-ptag">அமுத்ர (மறுமை)</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=gRz7H37ljT4" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter5" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 5</span>
+  </div>
+  <h3 class="vs-poster__topic">சமாதி ஷட்கம், சமம்</h3>
+  <p class="vs-poster__meta">Oct 23, 2026 · பகுதிகள் 18–22</p>
+  <p class="vs-poster__thesis">விவேகம் புத்தியில் வந்தாலும், உணர்வுமயமான மனம் அதை ஏற்க வைராக்கியம் வளர வேண்டும்.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">மீள்பார்வை: விவேகம், வைராக்கியம்</li>
+    <li class="vs-poster__point">பகுதி 20: தமம் – வாக் தபஸ்</li>
+    <li class="vs-poster__point">பகுதி 21: உபரதி</li>
+    <li class="vs-poster__point">பகுதி 22: திதிக்ஷா – பொறுமை</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">விவேகம்</span><span class="vs-ptag">வைராக்கியம்</span><span class="vs-ptag">ஆதீனம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=0gfLnBU7in4" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter6" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 6</span>
+  </div>
+  <h3 class="vs-poster__topic">உபரதி – மூன்று விளக்கங்கள்</h3>
+  <p class="vs-poster__meta">Oct 27, 2026 · பகுதி 22</p>
+  <p class="vs-poster__thesis">உபரதியின் பொதுப் பொருள் &quot;விட்டுவிடுதல்&quot;; சம்பிரதாயம் அதற்கு மூன்று விளக்கங்கள் தருகிறது.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">ஸ்வதர்மம்</li>
+    <li class="vs-poster__point">திதிக்ஷா – சகிப்புத் தன்மை</li>
+    <li class="vs-poster__point">சமாதானம் – அறிமுகம்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">கர்மயோகம்</span><span class="vs-ptag">ஆதி</span><span class="vs-ptag">அப்ரதிகாரபூர்வகம் ஸஹிஷ்ணுத்வம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=qZP10cRLXuU" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter7" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 7</span>
+  </div>
+  <h3 class="vs-poster__topic">சமாதானம்</h3>
+  <p class="vs-poster__meta">Oct 29, 2026 · பகுதிகள் 23–24</p>
+  <p class="vs-poster__thesis">சமாதானம் = ஊசலாடும் மனம் எடுத்த காரியத்திலேயே குவிந்து நிற்பது; அதுவே சிரவண-மனனத்துக்குத் தேவையான மன ஒருமைப்பாடு.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">லயமும் சமநிலையும்</li>
+    <li class="vs-poster__point">பகுதி 24: ஸ்ரத்தா</li>
+    <li class="vs-poster__point">வேதாந்த வாக்கியம் ஞானம் தருமா?</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">யதாவாக் ததாகாரி</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=4m9hzKwOtfE" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter8" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 8</span>
+  </div>
+  <h3 class="vs-poster__topic">முமுக்ஷுத்வம்: கால-தேச-வஸ்து பந்தம்</h3>
+  <p class="vs-poster__meta">Oct 30, 2026</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் அதிகாரியின் நான்காவது தகுதியான முமுக்ஷுத்வம் நிறைவடைந்து, அனுபந்தத்தின் &#x27;விஷயம்&#x27;, &#x27;பிரயோஜனம்&#x27; ஆகியவை விளக்கப்பட்டன.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">முன் வகுப்பின் தொடர்ச்சி: அனுபந்த சதுஷ்டயம்</li>
+    <li class="vs-poster__point">உணர்வுப் பசை: ராக-பய-க்ரோதம்</li>
+    <li class="vs-poster__point">அதிகாரிக்கு சாஸ்திர ஆதாரம்</li>
+    <li class="vs-poster__point">உபதேச ஸாஹஸ்ரீ ஸ்லோகம்: யாருக்கு உபதேசம்?</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">ஏவம்பூத</span><span class="vs-ptag">ப்ரமாதா</span><span class="vs-ptag">ப்ரசாந்தசித்தாய</span><span class="vs-ptag">ஜிதேந்த்ரியாய</span><span class="vs-ptag">ப்ரஹீணதோஷாய</span><span class="vs-ptag">யதோக்தகாரிணே</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=veStwhdDsds" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter9" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 9</span>
+  </div>
+  <h3 class="vs-poster__topic">முமுக்ஷுத்வம்: தீவிர இச்சையே தியாகத்தின் காரணம்</h3>
+  <p class="vs-poster__meta">Nov 3, 2026 · பகுதிகள் 25–30</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் முமுக்ஷுத்வம் நிறைவடைந்து, அனுபந்த சதுஷ்டயத்தின் விஷயம், பிரயோஜனம், சம்பந்தம் மூன்றும் முடிக்கப்பட்டு, அதிகாரி குருவை அடைவது (பகுதி 30) தொடங்கப்படுகிறது.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">அனுபந்த சதுஷ்டயம்: மீள்பார்வையும் நிறைவும்</li>
+    <li class="vs-poster__point">அதிகாரி குருவை அடைதல்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">ஜனனமரணாதி ஸம்ஸாரம்</span><span class="vs-ptag">அனல ஸந்தப்த:</span><span class="vs-ptag">தீப்தசிரா ஜலராசிமிவ</span><span class="vs-ptag">உபஹாரபாணி:</span><span class="vs-ptag">ஸ்ரோத்ரியம்</span><span class="vs-ptag">ப்ரஹ்மநிஷ்டம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=vbUTSR72E1o" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter10" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 10</span>
+  </div>
+  <h3 class="vs-poster__topic">குருவின் அவசியம்</h3>
+  <p class="vs-poster__meta">Nov 5, 2026 · பகுதிகள் 30–33</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பு குரு-சீடன் உறவைப் பற்றியது. குருவின் அவசியம், குரு கற்பிக்கும் முறையான அத்யாரோப-அபவாத நியாயம், வஸ்து-அவஸ்து என்ற வேறுபாடு (பகுதிகள் 30–33) ஆகியவை விளக்கப்படுகின்றன.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">குருவின் கடமையும் கற்பிக்கும் முறையும்</li>
+    <li class="vs-poster__point">அத்யாரோபமும் அபவாதமும் நடைமுறையில்; வஸ்துவின் வரையறை</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">ஸ்ரோத்ரியர்</span><span class="vs-ptag">தத்விஜ்ஞானார்த்தம்</span><span class="vs-ptag">ரிக்தபாணிர் ந ஸேவேத</span><span class="vs-ptag">ஸச்சிதானந்தம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=cOTman_mSpo" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter11" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 11</span>
+  </div>
+  <h3 class="vs-poster__topic">வஸ்துவுக்கான பிரமாணங்கள்</h3>
+  <p class="vs-poster__meta">Nov 6, 2026 · பகுதி 34</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் வஸ்துவுக்கான உபநிஷத் பிரமாணங்கள், வஸ்து-அவஸ்துவைப் புரிந்துகொள்ள ஒரு உவமை, அவஸ்துவாகிய அஜ்ஞானத்தின் இலக்கணம் (பகுதி 34), பாகவதம் சொல்லும் அஜ்ஞானத்தின் ஐந்து விருத்திகள் ஆகியவை விளக்கப்பட்டன.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">உவமை: கண்ணாடிச் சுவரில் வழியும் அருவி</li>
+    <li class="vs-poster__point">அவஸ்து = அஜ்ஞானம்</li>
+    <li class="vs-poster__point">உறக்கத்தில் அஜ்ஞானமும் ஆனந்தமும்</li>
+    <li class="vs-poster__point">பாகவதம்: சிருஷ்டி அஜ்ஞானத்திலிருந்தே தொடங்குகிறது</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">சங்கரர் (பிருஹதாரண்யக பாஷ்யம்)</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=6V3Yjelr7dI" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter12" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 12</span>
+  </div>
+  <h3 class="vs-poster__topic">அஜ்ஞானம்: ஞானாபாவம் அல்ல, மித்யா</h3>
+  <p class="vs-poster__meta">Nov 10, 2026 · பகுதி 35</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் அவஸ்துவாகிய அஜ்ஞானத்தின் இலக்கணம் (பகுதி 34) விரிவாக விளக்கப்பட்டது; ஹோலோகிராம் உவமையும் பாகவதச் சிருஷ்டிக் கதையும் இணைத்துக் காட்டப்பட்டன; இறுதியில் சமஷ்டி-வ்யஷ்டி அஜ்ஞானம் (பகுதி 35) தொடங்கப்பட்டது.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">த்ரிகுணாத்மகம்: மூன்று குணங்கள்</li>
+    <li class="vs-poster__point">ஜ்ஞானவிரோதி, பாவரூபம், அனுபவம்</li>
+    <li class="vs-poster__point">ஹோலோகிராம்: உளதும் இலதுமான பொருளுக்கு உதாரணம்</li>
+    <li class="vs-poster__point">பாகவதம்: பாற்கடல் = பிரபஞ்சத்தின் ஹோலோகிராம்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">நியாய முறை</span><span class="vs-ptag">ஜ்ஞானவிரோதி</span><span class="vs-ptag">பாவரூபம்</span><span class="vs-ptag">ச்ருதி</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=qXrUg0d8d78" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter13" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 13</span>
+  </div>
+  <h3 class="vs-poster__topic">அவித்யை: மறைக்கப்பட்ட அறிவுணர்வு</h3>
+  <p class="vs-poster__meta">Nov 12, 2026 · பகுதிகள் 35–38</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் அஜ்ஞானத்தை &#x27;மறைக்கப்பட்ட அறிவுணர்வு&#x27; என்றும் &#x27;உபாதி&#x27; என்றும் விளக்கி, சமஷ்டி-வ்யஷ்டி அஜ்ஞானம் (பகுதிகள் 35–37) மற்றும் சமஷ்டி உபாதியுடன் கூடிய ஈஸ்வரன் (பகுதி 38) விளக்கப்பட்டன.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">உபாதி: ஸ்படிகமும் ஆரஞ்சு துணியும்</li>
+    <li class="vs-poster__point">சமஷ்டி, வ்யஷ்டி: மொத்தமும் சில்லறையும்</li>
+    <li class="vs-poster__point">சமஷ்டி அஜ்ஞானம் = உத்க்ருஷ்ட உபாதி</li>
+    <li class="vs-poster__point">உத்க்ருஷ்டம், நிக்ருஷ்டம்: காவல்துறை உதாரணம்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">ஆழ்ந்த உறக்கம்</span><span class="vs-ptag">அவ்யக்தம்</span><span class="vs-ptag">ஸர்வஜ்ஞத்வம்</span><span class="vs-ptag">ஸர்வேச்வரத்வம்</span><span class="vs-ptag">ஸர்வநியந்த்ருத்வம்</span><span class="vs-ptag">அவ்யக்தம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=dLQEHr79SEI" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter14" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 14</span>
+  </div>
+  <h3 class="vs-poster__topic">அஞ்ஞானம்: &#x27;இன்மை&#x27; அல்ல, &#x27;மறைப்பு&#x27;</h3>
+  <p class="vs-poster__meta">Nov 13, 2026 · பகுதிகள் 34–35</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் வேதாந்த ஸாரத்துக்குள் நுழையும் முன் சுவாமி மூன்று அடிப்படைத் தலைப்புகளை விளக்கினார்: (1) அஞ்ஞானம் என்றால் உண்மையில் என்ன, (2) தகவல்–வடிவம் (நாம–ரூபம்), (3) எண்ணங்களே தன்னை மறைக்கும் அஞ்ஞானம். &#x27;இந்த மூன்றையும்…</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">முந்தைய வகுப்பின் நினைவூட்டல்: மொத்தமும் சில்லறையும்</li>
+    <li class="vs-poster__point">மொத்த அஞ்ஞானம் → ஈஸ்வரன், சில்லறை → ஜீவன்</li>
+    <li class="vs-poster__point">தகவல் (Information) → வடிவம் (Formation): நாம–ரூபம்</li>
+    <li class="vs-poster__point">மூன்றாவது தலைப்பு: எண்ணங்களே அஞ்ஞானம்</li>
+  </ol>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=KFD9A09IBoc" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter15" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 15</span>
+  </div>
+  <h3 class="vs-poster__topic">AI &amp; Robotic basic rules · அஞ்ஞான விசாரம்</h3>
+  <p class="vs-poster__meta">Nov 19, 2026 · பகுதிகள் 35–37</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் சுவாமி ஹோலோகிராம், ஃப்ராக்டல் வடிவியல், ஐசக் அசிமோவின் ரோபாட் விதிகள் ஆகிய உவமைகள் மூலம் சமஷ்டி–வ்யஷ்டி அஞ்ஞானத்தையும், இறைவன் ஜீவனுக்குக் கொடுத்த &#x27;மென்பொருளையும்&#x27; (புர்யஷ்டகம்) விளக்கி, வேதாந்த ஸாரம் பகுதிகள்…</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">நினைவூட்டல்: அஞ்ஞானத்தின் பெயர்கள்</li>
+    <li class="vs-poster__point">இரண்டு அறிவியல் உவமைகள்</li>
+    <li class="vs-poster__point">அசிமோவின் ரோபாட் விதிகள்</li>
+    <li class="vs-poster__point">புர்யஷ்டகம்: இறைவன் கொடுத்த மென்பொருள்</li>
+    <li class="vs-poster__point">உணர்வு (Consciousness): இறைவன் மட்டுமே தருவது</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">ஆற்றல்</span><span class="vs-ptag">சித்</span><span class="vs-ptag">சித்தம்</span><span class="vs-ptag">உபாதி</span><span class="vs-ptag">உபஹிதம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=thC5pyxcKic" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter16" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 16</span>
+  </div>
+  <h3 class="vs-poster__topic">மரண பயம் ஏன்?</h3>
+  <p class="vs-poster__meta">Nov 20, 2026 · பகுதிகள் 36–37</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் சுவாமி அஞ்ஞானத்தை ஒரு புதிய கோணத்தில் விளக்கினார்: எர்வின் ஷ்ரோடிங்கரின் &#x27;உயிர் என்றால் என்ன?&#x27; (What Is Life?) நூலின் என்ட்ரோபி கருத்தைக் கொண்டு, அஞ்ஞானம் = மரண பயம்; மோட்சம் = அபயம் என்று காட்டி, வேதாந்த ஸாரம்…</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">அஞ்ஞானம்: மறைப்பும் திரிபும்</li>
+    <li class="vs-poster__point">&#x27;உயிர் என்றால் என்ன?&#x27; — ஒரு நூலைத் தேடிய கதை</li>
+    <li class="vs-poster__point">அமீபாவிலிருந்து தொடங்கு: ஏன் வாழ்க்கை போராட்டம்?</li>
+    <li class="vs-poster__point">ஸ்திதி = சமநிலை</li>
+    <li class="vs-poster__point">மரணத்தோடு போராடுவதே அஞ்ஞானம்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">அமீபா</span><span class="vs-ptag">ஆற்றங்கரைத் திட்டு</span><span class="vs-ptag">ஸ்படிகம் + சிவப்புத் துணி</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=DIdi9CVXZeA" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter17" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 17</span>
+  </div>
+  <h3 class="vs-poster__topic">அஞ்ஞான விசாரம்</h3>
+  <p class="vs-poster__meta">Nov 20, 2026 · பகுதிகள் 37–39</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் சுவாமி, அஞ்ஞானம் எம்மிடமே — &#x27;நான்&#x27; என்ற எழுச்சியாக — இருக்கிறது என்று காட்டி, மூளையின் உணர்வு/இயக்க முறை உதாரணத்தால் ஸத்த்வ–ரஜஸ்–தமஸ் குணங்களை விளக்கி, வேதாந்த ஸாரம் பகுதிகள் 37–39 (ஈஸ்வரனின் ஸமஷ்டி உபாதி)…</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">&#x27;நான்&#x27; — உலகின் மிகப்பெரிய பொய</li>
+    <li class="vs-poster__point">&#x27;நான்&#x27; — பரம வைரி</li>
+    <li class="vs-poster__point">ஒரே இடத்தில் இரண்டு — அத்வைதம் எப்படி?</li>
+    <li class="vs-poster__point">மாயையின் மூன்று குணங்கள் — சங்கரரின் லக்ஷணம்</li>
+    <li class="vs-poster__point">மூளையின் உவமை: உணர்வு முனை (sensory cortex), இயக்க முனை</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">தமஸ்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=ROZHuBnHPE4" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter18" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 18</span>
+  </div>
+  <h3 class="vs-poster__topic">உபாதி ஊடகம் ஓம் மாயா</h3>
+  <p class="vs-poster__meta">Nov 26, 2026 · பகுதி 38</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் சுவாமி, மாயையை ஊடகம் (medium) என்றும், உபாதியை தகவல் (message) என்றும் — மார்ஷல் மெக்லூகனின் &#x27;The medium is the message&#x27; கருத்து, மக்கள் தொடர்பியல் கோட்பாடு ஆகியவற்றின் மூலம் — புதிய கோணத்தில் விளக்கினார். வேதாந்த…</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">அஞ்ஞானம் அறிவை அழிப்பதில்லை; வேறொரு அறிவைத் தருகிறது</li>
+    <li class="vs-poster__point">அனுப்புனர், மீடியம், மெசேஜ், பெறுநர் — இறைவனின் லீலை</li>
+    <li class="vs-poster__point">மெக்லூகன்: &#x27;The medium is the message&#x27;</li>
+    <li class="vs-poster__point">மனிதன் தகவலை உண்டாக்குகிறான்; தகவல் மனிதனை மாற்றுகிறது</li>
+    <li class="vs-poster__point">ஊடகத்தின் வல்லமையும் எல்லையும்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">ஆவரணம்</span><span class="vs-ptag">விக்ஷேபம்</span><span class="vs-ptag">ஈச்வரன்</span><span class="vs-ptag">லீலை</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=wlTtFmZ9lHY" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter19" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 19</span>
+  </div>
+  <h3 class="vs-poster__topic">God&#x27;s database · சமஷ்டி வியஷ்டி</h3>
+  <p class="vs-poster__meta">Dec 1, 2026</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் சுவாமி, வஸ்து–அவஸ்து வேறுபாட்டையும் தேவதத்தன்–ஆட்டுக் கதையையும் நினைவூட்டி, ஸமஷ்டி–வ்யஷ்டி அஞ்ஞானத்தைப் புர்யஷ்டகத்தின் வழியே விளக்கி, சித்தத்தை ஈஸ்வரனின் &#x27;ரிலேஷனல் டேட்டாபேஸ்&#x27; ஆக — ஒவ்வொரு ஜீவனும் ஒரு கிடைவரிசை…</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">முன்னுரை: வஸ்து, அவஸ்து, தேவதத்தன் கதை</li>
+    <li class="vs-poster__point">ஸமஷ்டி – வ்யஷ்டி, புர்யஷ்டகம், சித்தம் என்ற தரவுத்தளம்</li>
+    <li class="vs-poster__point">ரிலேஷனல் டேட்டாபேஸ் – ஈஸ்வரனின் பார்வை</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">ச்ரவணம்</span><span class="vs-ptag">மனனம்</span><span class="vs-ptag">நிதித்யாஸனம்</span><span class="vs-ptag">ஸமஷ்டி</span><span class="vs-ptag">வ்யஷ்டி</span><span class="vs-ptag">புர்யஷ்டகம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=D866e918nYc" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter20" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 20</span>
+  </div>
+  <h3 class="vs-poster__topic">உபாதி விசாரம்</h3>
+  <p class="vs-poster__meta">Dec 1, 2026 · பகுதிகள் 34–39</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் சுவாமி, உபாதியின் இரு வேலைகளான ஆவரணமும் விக்ஷேபமும் நமது &#x27;ஞானரஸ&#x27; ஸ்வபாவத்தை எவ்வாறு மறைக்கின்றன என்று விளக்கி, இயந்திரம்–மனிதன்–தாவரம் என்ற மூவகைக் கற்றலையும் டார்வினின் தாவர ஆய்வையும் கொண்டு அந்தக்கரணத்தில்…</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">உபாதி – மறைத்தலும் காட்டுதலும்; மூன்று வகைக் கற்றல்</li>
+    <li class="vs-poster__point">அந்தக்கரணம் என்ற நாடி வலைப்பின்னல் – ஜீவத்துவம் எப்படித் தோன்றுகிறது</li>
+    <li class="vs-poster__point">மூலம்: ஸமஷ்டி அஜ்ஞானம் – ஈஸ்வரன்; வ்யஷ்டிக்கு தொடக்கம்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">உபஹித சைதன்யம்</span><span class="vs-ptag">நிருபஹித சைதன்யம்</span><span class="vs-ptag">ஞானரஸம்</span><span class="vs-ptag">ஜீவத்துவம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=vpuVVfYq8-M" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter21" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 21</span>
+  </div>
+  <h3 class="vs-poster__topic">சமஸ்டி - வியஷ்டி</h3>
+  <p class="vs-poster__meta">Dec 4, 2026</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் சுவாமி, ஸமஷ்டி–வ்யஷ்டி என்பது இரு பொருள்களின் வேறுபாடல்ல, பார்க்கும் கோணமே என்பதை வனம்–மரம், இரண்டு பறவைகள், மல்டிப்ளெக்ஸ் திரையரங்கு ஆகிய உவமைகளால் நிறுவி, உத்க்ருஷ்ட–நிக்ருஷ்ட உபாதிகளை விசுத்த ஸத்வம்–மலின ஸத்வம்…</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">வஸ்து–அவஸ்து, ஸமஷ்டி–வ்யஷ்டி பார்வை</li>
+    <li class="vs-poster__point">விசுத்த ஸத்வம் – மலின ஸத்வம்</li>
+    <li class="vs-poster__point">ஈஸ்வரனின் தன்மைகளும் பெயர்களும்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">ஸர்வஜ்ஞத்வம்</span><span class="vs-ptag">ஸர்வேஸ்வரத்வம்</span><span class="vs-ptag">ஸர்வநியந்த்ருத்வம்</span><span class="vs-ptag">அவ்யக்தம்</span><span class="vs-ptag">அந்தர்யாமி</span><span class="vs-ptag">ஜகத்காரணம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=EL6BUb83rZk" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter22" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 22</span>
+  </div>
+  <h3 class="vs-poster__topic">அண்டமும் பிண்டமும்</h3>
+  <p class="vs-poster__meta">Dec 4, 2026</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் சுவாமி, அண்டமும் பிண்டமும் ஒரே பொருளின் இரு பார்வைகளே என்பதைக் காரணம்–ஸூக்ஷ்மம்–ஸ்தூலம் என்ற மூன்று நிலைகளாலும், ஈஸ்வரன் முதல் விஸ்வன் வரையுள்ள ஆறு பெயர்களாலும் காட்டி, பதினான்கு உலகங்கள், நால்வகை ப்ரளயங்கள் என…</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">அண்டம் – பிண்டம்; காரணம் – ஸூக்ஷ்மம் – ஸ்தூலம்</li>
+    <li class="vs-poster__point">பிண்டத்தில் காரணம்: டி.என்.ஏ., ஜீனோம், இரட்டையர் ஆய்வு</li>
+    <li class="vs-poster__point">ஆவரணம் – விக்ஷேபம் செல்லில்; ஈஸ்வரனும் ப்ராஜ்ஞனும்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">காரணம்</span><span class="vs-ptag">ஸூக்ஷ்மம்</span><span class="vs-ptag">ஸ்தூலம்</span><span class="vs-ptag">அண்டம்</span><span class="vs-ptag">பிண்டம்</span><span class="vs-ptag">ஹிரண்யகர்ப்பன்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=bUn_-lFLNSY" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter23" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 23</span>
+  </div>
+  <h3 class="vs-poster__topic">சமஷ்டி வியஷ்டி அஞ்ஞான விசாரம்</h3>
+  <p class="vs-poster__meta">Dec 4, 2026 · பகுதிகள் 40–45</p>
+  <p class="vs-poster__thesis">இந்த வகுப்பில் சுவாமி, அஞ்ஞானம் மடமை அல்ல — காலம், இடம், பொருள், ஆற்றல் என்ற நான்கால் கட்டப்பட்டு விட்டுவிட்டுத் தோன்றும் ‘ப்ரவாக ஞானமே’ என்ற புதிய கோணத்தைத் தந்து, ஸமஷ்டி–வ்யஷ்டியை நூலக உவமையால் (நூலகம் முழுவதையும் தொடாமல்…</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">அஞ்ஞானம் — ஒரு புதிய கோணம்; நூலக உவமை</li>
+    <li class="vs-poster__point">வ்யஷ்டி — மலின ஸத்வம், அல்பஜ்ஞன், ப்ராஜ்ஞன்</li>
+    <li class="vs-poster__point">‘ப்ராஜ்ஞ’ — சொல் விளக்கம்; ஜீவனின் காரண சரீரம்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">அத்யாரோப அபவாதம்</span><span class="vs-ptag">ப்ரவாக ஞானம்</span><span class="vs-ptag">அல்பஜ்ஞத்வம்</span><span class="vs-ptag">ப்ராஜ்ஞன்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=anyyWIqX_jU" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter24" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 24</span>
+  </div>
+  <h3 class="vs-poster__topic">அஞ்ஞானம், மாயை — ஈஸ்வரனும் ஜீவனும்</h3>
+  <p class="vs-poster__meta">Dec 14, 2026 · பகுதிகள் 40–45</p>
+  <p class="vs-poster__thesis">அவஸ்துவுக்கு மூன்று பெயர்கள்: மாயை, அஞ்ஞானம், த்ரிகுணாத்மிகா. ஸ்ருஷ்டி செய்யும்போது அதே மாயை ‘ப்ரக்ருதி’.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">ப்ராஜ்ஞன், கண்ணாடி உவமை, ‘நான்’ என்ற உணர்வு</li>
+    <li class="vs-poster__point">வ்யஷ்டி அஞ்ஞானத்துக்குள் என்ன இருக்கிறது? — அடிப்படை உள்ளுணர்வுகள்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">உபஹித சைதன்யம்</span><span class="vs-ptag">அனீஸ்வரத்வம்</span><span class="vs-ptag">வாசனை</span><span class="vs-ptag">அஹங்காராதி காரணத்வம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=06d0dOVI0T8" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter25" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 25</span>
+  </div>
+  <h3 class="vs-poster__topic">சமஸ்டி வியஷ்டி அஞ்ஞானம்</h3>
+  <p class="vs-poster__meta">Dec 14, 2026 · பகுதிகள் 46–49</p>
+  <p class="vs-poster__thesis">ஒரே ஸச்சிதானந்த வஸ்து — உத்க்ருஷ்ட (ஸமஷ்டி) உபாதியால் ஈஸ்வரன், நிக்ருஷ்ட (வ்யஷ்டி) உபாதியால் ப்ராஜ்ஞன்.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">ஈஸ்வரனும் ப்ராஜ்ஞனும் — ஒன்றா, வேறா?</li>
+    <li class="vs-poster__point">பகுதி 46: ஆழ்ந்த உறக்கமும் ஆனந்த விருத்தியும்</li>
+    <li class="vs-poster__point">பகுதிகள் 47–49: ஸமஷ்டி-வ்யஷ்டி அபேதம், துரீயம்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">பூமா</span><span class="vs-ptag">அங்குஷ்டமாத்ரம்</span><span class="vs-ptag">அபாவ ப்ரத்யயம்</span><span class="vs-ptag">துரீயம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=MLMoBXvC0xk" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter26" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 26</span>
+  </div>
+  <h3 class="vs-poster__topic">துரியமும் மகாவாக்கியமும் — வாச்யார்த்தம், லக்ஷ்யார்த்தம்</h3>
+  <p class="vs-poster__meta">Dec 14, 2026 · பகுதிகள் 51–52</p>
+  <p class="vs-poster__thesis">வனம்-மரம், நீர்நிலை-நீர்த்துளி: உபாதிகள் வேறாகத் தோன்றினாலும் அவற்றைச் சூழ்ந்த ஆகாயம் (உபஹிதம்) ஒன்றே. வன ஆகாயம், வ்ருக்ஷ ஆகாயம் என்பது பெயரளவில் மட்டுமே.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">பகுதிகள் 51–52: அஞ்ஞானத்தின் இரு சக்திகள் — ஆவரணம், விக்ஷேபம்</li>
+    <li class="vs-poster__point">ஆவரண சக்தி — மேகமும் சூரியனும்; மனம் நிரப்பும் பொய்கள்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">கௌணார்த்தம் (உபசாரம்)</span><span class="vs-ptag">லக்ஷணார்த்தம்</span><span class="vs-ptag">வாச்யார்த்தம்</span><span class="vs-ptag">லக்ஷ்யார்த்தம்</span><span class="vs-ptag">ஆவரண சக்தி</span><span class="vs-ptag">விக்ஷேப சக்தி</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=9JFheCnlAy4" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter27" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 27</span>
+  </div>
+  <h3 class="vs-poster__topic">மனம் — தானே மாறிக்கொள்ளும் ஜடக் கருவி</h3>
+  <p class="vs-poster__meta">Dec 22, 2026 · பகுதிகள் 53–54</p>
+  <p class="vs-poster__thesis">கடந்த வகுப்பின் தொடர்ச்சி: மனம் நம்மை ஏமாற்றுகிறது. மனம் ஆத்மாவிலிருந்தே பிறந்த, நாடி-ப்ராணங்களால் கட்டமைக்கப்பட்ட ஒரு &#x27;ப்ராசஸிங் யூனிட்&#x27;. சுயமாக அறிவற்றது; ஆனால் சூழ்நிலைக்கேற்பத் தன்னை மாற்றிக்கொள்ளும்.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">மனம் நிரப்பும் இடைவெளிகள் — அத்யாஸத்தின் உதாரணங்கள்</li>
+    <li class="vs-poster__point">பகுதிகள் 53–54: ஆவரணமும் விக்ஷேபமும் — ஆத்மாவிலிருந்து ஆகாசம் வரை</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">கர்த்ருத்வம்</span><span class="vs-ptag">போக்த்ருத்வம்</span><span class="vs-ptag">துச்ச ஸம்ஸார பாவனை</span><span class="vs-ptag">அஸம்பாவனை</span><span class="vs-ptag">விபரீத பாவனை</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=eoAEbJUB8WU" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter28" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 28</span>
+  </div>
+  <h3 class="vs-poster__topic">சமஷ்டி வியஷ்டி அஞ்ஞானம்</h3>
+  <p class="vs-poster__meta">Dec 22, 2026 · பகுதிகள் 53–56</p>
+  <p class="vs-poster__thesis">அஞ்ஞானம் ஸமஷ்டி உபாதியாக இருந்து சைதன்யத்தை ஈஸ்வரனாகவும், வ்யஷ்டி உபாதியாக இருந்து அதே சைதன்யத்தை ஜீவனாகவும் காட்டுகிறது. அதன் இரு சக்திகள்: மறைத்தல் (ஆவரணம்), திரித்தல் (விக்ஷேபம்).</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">ஸமஷ்டியில் விக்ஷேபம் மட்டும், வ்யஷ்டியில் இரண்டும் — QR கோடு உவமை</li>
+    <li class="vs-poster__point">பகுதிகள் 53–54 மீண்டும்; விவர்த்தமும் பரிணாமமும்; விஞ்ஞானம்</li>
+    <li class="vs-poster__point">பகுதிகள் 55–56: பிரம்மமே நிமித்த காரணமும் உபாதான காரணமும்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">விவர்த்தம்</span><span class="vs-ptag">பரிணாமம்</span><span class="vs-ptag">நிமித்த காரணம்</span><span class="vs-ptag">உபாதான காரணம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=tAjrv5_OEuk" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter29" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 29</span>
+  </div>
+  <h3 class="vs-poster__topic">சிருஷ்டி கிரமம்</h3>
+  <p class="vs-poster__meta">Dec 22, 2026 · பகுதிகள் 57–58</p>
+  <p class="vs-poster__thesis">உள்ளதை இரண்டாகச் சொல்கிறோம்: வஸ்து (ஸத்யம் — எதையும் சாராதது), அவஸ்து (மித்யா — ஸத்யத்தைச் சார்ந்தது). கயிறு பாம்பின்றி இருக்கும்; பாம்பு கயிறின்றி இருக்காது.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">தொகுப்பு: வஸ்து — இயல்புணர்வு; அவஸ்து — திரிபுணர்வு</li>
+    <li class="vs-poster__point">பகுதி 57: ஸ்ருஷ்டி க்ரமம் — தமப்ரதான விக்ஷேபத்திலிருந்து ஆகாசம்</li>
+    <li class="vs-poster__point">உபநிஷத்துகளின் ஸ்ருஷ்டி வரிசைகள்; பகுதி 58</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">வஸ்து</span><span class="vs-ptag">அவஸ்து</span><span class="vs-ptag">இயல்புணர்வு</span><span class="vs-ptag">மகத்</span><span class="vs-ptag">ஸ்ரத்தை</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=7B8YNfuxD00" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter30" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 30</span>
+  </div>
+  <h3 class="vs-poster__topic">பிராணன் - சூட்சும சரீரம்</h3>
+  <p class="vs-poster__meta">Dec 22, 2026 · பகுதிகள் 59–62</p>
+  <p class="vs-poster__thesis">வஸ்து = ப்ரஹ்மம் (ஸச்சித்ஸுகம்); அவஸ்து = ஜகத் — காரணம், ஸூக்ஷ்மம், ஸ்தூலம். விதை → முளை → மரம்; மடித்த குடை → சற்றே விரித்தது → முழுவதும் விரித்தது.</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">காரணம் → ஸூக்ஷ்மம்; உணர்வதும் உணரப்படுவதும் ஒன்றே</li>
+    <li class="vs-poster__point">முக்ய ப்ராணன் — இழைகள், அக்ஷரங்கள், உணர்வுகள்</li>
+    <li class="vs-poster__point">ஸூக்ஷ்ம சரீரம் — இந்திரியங்கள், கோசங்கள், நாடிகள்; பகுதிகள் 59–62</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">முக்ய ப்ராணன்</span><span class="vs-ptag">ஸூக்ஷ்ம சரீரம்</span><span class="vs-ptag">காரண சரீரம்</span><span class="vs-ptag">நாடி</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=vhqglL0upgQ" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter31" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 31</span>
+  </div>
+  <h3 class="vs-poster__topic">சூட்சும சரீரம் விளக்கம்</h3>
+  <p class="vs-poster__meta">Dec 24, 2026 · பகுதிகள் 61–66</p>
+  <p class="vs-poster__thesis">உண்மையில் ஸூக்ஷ்ம சரீரமே மனிதன், அதுவே ஜீவன். ஆத்மா எங்கும் வியாபித்திருப்பதால் ஸூக்ஷ்ம சரீரம் எப்போதும் ஆத்மாவுடன் இருக்கிறது; ஸூக்ஷ்ம சரீர உபாதியுடன் கூடிய ஆத்மாவே ஜீவாத்மா. &#x27;நான் ஜீவன்&#x27; எனும்போது ஆத்மாவும் உடனிருப்பதை…</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">17 அவயவங்கள்; ஞானேந்திரியங்கள் — உணர்வே உணர்வியாகிறது</li>
+    <li class="vs-poster__point">புத்தியும் மனமும் — அறிவும் உணர்வும்</li>
+    <li class="vs-poster__point">சித்தம், அஹங்காரம்; விஜ்ஞானமய, மனோமய கோசங்கள்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">லிங்க சரீரம்</span><span class="vs-ptag">தன்மாத்ரை</span><span class="vs-ptag">ஹிரண்யகர்ப்பன்</span><span class="vs-ptag">புத்தி</span><span class="vs-ptag">மனம்</span><span class="vs-ptag">சித்தம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=p4STA67XwlU" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
+<section class="vs-note vs-hidden" id="vsposter32" aria-hidden="true">
+<div class="vs-poster">
+  <div class="vs-poster__top">
+    <span class="vs-poster__series">வேதாந்த ஸாரம்</span>
+    <span class="vs-poster__no">வகுப்பு 32</span>
+  </div>
+  <h3 class="vs-poster__topic">பிராண விசாரம்</h3>
+  <p class="vs-poster__meta">Dec 25, 2026 · பகுதிகள் 75–78</p>
+  <p class="vs-poster__thesis">ப்ரஹ்மம் ஞானரசம் (ஞானம் = அறிவு, ரசம் = உணர்வு). உணரவும் அறியவும் தனக்கு வேறாக ஒன்று வேண்டும் என்று கற்பித்ததே ஜகத்; இடையே உணர்வி-அறிவி என்ற சாதனத்தையும் உண்டாக்கிக்கொண்டார். ஸமஷ்டியில்: உணர்வு = ஈஸ்வரன் (காரணம்), உணர்வி =…</p>
+  <ol class="vs-poster__points">
+    <li class="vs-poster__point">மீள்பார்வை; விஜ்ஞானமய கோசம் — சிற்றுணர்வும் பேருணர்வும்</li>
+    <li class="vs-poster__point">மனோமய கோசம்; கர்மேந்திரியங்கள்</li>
+    <li class="vs-poster__point">ஐந்து ப்ராணன்கள்</li>
+  </ol>
+  <div class="vs-poster__terms">
+    <span class="vs-poster__label">முக்கியச் சொற்கள்</span>
+    <span class="vs-ptag">ஞானரசம்</span><span class="vs-ptag">சிற்றுணர்வு / பேருணர்வு</span><span class="vs-ptag">மகத்</span><span class="vs-ptag">ப்ரபஞ்சோபசமம்</span><span class="vs-ptag">இதம் கர்தவ்யம்</span><span class="vs-ptag">ஸர்வகர்ம ஸந்யாஸம்</span>
+  </div>
+  <div class="vs-poster__foot">
+    <span>சுவாமி சங்கரானந்தா · ஆத்ம வித்யாலயம்</span>
+    <a href="https://www.youtube.com/watch?v=WbjGkpOJJCA" target="_blank" rel="noopener">▶ காணொளி</a>
+  </div>
+</div>
+</section>
+
 <section class="vs-note vs-hidden" id="vsterm0" aria-hidden="true">
   <p class="vs-term__sense"><span class="vs-term__cls">வகுப்பு 1</span> துண்டுபடாதது, பிளக்க முடியாதது</p>
 </section>
@@ -8330,13 +9370,64 @@ discourse continues.</p>
   background:var(--vs-accent-soft);color:var(--vs-fg);border-radius:0 8px 8px 0}
 .vs-modal__body li{margin:.3em 0;line-height:1.6}
 .vs-modal__body a{color:var(--vs-accent)}
+/* -- group headings ------------------------------------------------------ */
+.vs-wrap .vs-group__head{font-size:1.1rem;margin:34px 0 2px;padding-bottom:.3em;
+  border-bottom:1px solid var(--vs-line);color:var(--vs-fg)}
+.vs-group__hint{font-size:.76rem;font-weight:400;color:var(--vs-muted)}
+
+/* -- poster tiles (the "at a glance" group) ------------------------------ */
+.vs-pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:18px 0 6px}
+.vs-pcard{display:flex;flex-direction:column;align-items:flex-start;gap:5px;text-align:left;
+  font:inherit;cursor:pointer;width:100%;color:var(--vs-fg);background:var(--vs-card);
+  border:1px solid var(--vs-line);border-left:3px solid var(--vs-accent);border-radius:10px;
+  padding:12px 14px;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
+.vs-pcard:hover,.vs-pcard:focus-visible{transform:translateY(-2px);border-color:var(--vs-accent);
+  box-shadow:var(--vs-shadow);outline:none}
+.vs-pcard__no{font-size:1.5rem;font-weight:700;line-height:1;color:var(--vs-accent)}
+.vs-pcard__topic{font-size:.82rem;line-height:1.4;
+  font-family:'Noto Sans Tamil','Latha','Nirmala UI',system-ui,sans-serif}
+.vs-pcard__meta{font-size:.7rem;color:var(--vs-muted);margin-top:auto}
+
+/* -- the poster sheet itself (opens in the modal) ------------------------- */
+.vs-poster{font-family:'Noto Sans Tamil','Latha','Nirmala UI',system-ui,sans-serif;
+  border:1px solid var(--vs-line);border-top:4px solid var(--vs-accent);border-radius:12px;
+  background:var(--vs-card);padding:22px 24px 18px;margin:10px 0 4px}
+.vs-poster__top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;
+  gap:10px;border-bottom:1px solid var(--vs-line);padding-bottom:9px}
+.vs-poster__series{font-size:.76rem;font-weight:700;letter-spacing:.08em;color:var(--vs-muted);
+  text-transform:uppercase}
+.vs-poster__no{font-size:.76rem;font-weight:700;color:var(--vs-accent);
+  background:var(--vs-accent-soft);border:1px solid var(--vs-line);padding:3px 11px;border-radius:999px}
+.vs-wrap .vs-poster h3.vs-poster__topic{font-size:1.5rem;line-height:1.3;margin:16px 0 4px;color:var(--vs-fg)}
+.vs-wrap .vs-poster p.vs-poster__meta{font-size:.78rem;color:var(--vs-muted);margin:0 0 14px}
+.vs-wrap .vs-poster p.vs-poster__thesis{font-size:1rem;line-height:1.6;margin:0 0 16px;padding:11px 15px;
+  color:var(--vs-fg);background:var(--vs-accent-soft);border-left:3px solid var(--vs-accent);
+  border-radius:0 8px 8px 0}
+.vs-wrap .vs-poster ol.vs-poster__points{margin:0 0 16px;padding:0;list-style:none;counter-reset:vsp}
+.vs-wrap .vs-poster li.vs-poster__point{counter-increment:vsp;position:relative;margin:0 0 9px;
+  padding-left:34px;font-size:.98rem;line-height:1.5}
+.vs-wrap .vs-poster li.vs-poster__point::before{content:counter(vsp);position:absolute;left:0;top:1px;
+  width:23px;height:23px;border-radius:50%;display:grid;place-items:center;font-size:.73rem;
+  font-weight:700;color:var(--vs-accent);background:var(--vs-accent-soft);border:1px solid var(--vs-line)}
+.vs-poster__terms{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 16px;
+  padding-top:13px;border-top:1px solid var(--vs-line)}
+.vs-poster__label{font-size:.7rem;font-weight:700;letter-spacing:.05em;color:var(--vs-muted);
+  text-transform:uppercase;margin-right:3px}
+.vs-ptag{font-size:.78rem;color:var(--vs-fg);background:var(--vs-accent-soft);
+  border:1px solid var(--vs-line);border-radius:999px;padding:3px 11px}
+.vs-poster__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:10px;padding-top:12px;border-top:1px solid var(--vs-line);font-size:.76rem;color:var(--vs-muted)}
+.vs-poster__foot a{font-weight:600;color:var(--vs-accent);text-decoration:none}
+.vs-poster__foot a:hover{text-decoration:underline}
 .vs-video{margin:0 0 1.2em}
 .vs-video a{display:inline-flex;align-items:center;gap:6px;font-size:.88rem;font-weight:600;
   color:var(--vs-accent);background:var(--vs-accent-soft);border:1px solid var(--vs-line);
   border-radius:999px;padding:6px 14px;text-decoration:none}
 .vs-video a:hover{border-color:var(--vs-accent)}
 body.vs-lock{overflow:hidden}
-@media (max-width:560px){.vs-grid{grid-template-columns:1fr}.vs-modal__panel{max-height:92vh}}
+@media (max-width:560px){.vs-grid{grid-template-columns:1fr}.vs-modal__panel{max-height:92vh}
+  .vs-pgrid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+  .vs-poster{padding:18px 16px 14px}.vs-wrap .vs-poster h3.vs-poster__topic{font-size:1.25rem}}
 </style>
 
 <script>
@@ -8366,7 +9457,7 @@ body.vs-lock{overflow:hidden}
     bodyEl.innerHTML='';
     lastFocus&&lastFocus.focus();
   }
-  document.querySelectorAll('.vs-card,.vs-term').forEach(function(card){
+  document.querySelectorAll('.vs-card,.vs-term,.vs-pcard').forEach(function(card){
     card.addEventListener('click',function(){
       lastFocus=card;
       open(card.getAttribute('data-note'),card.getAttribute('data-title'),card.getAttribute('data-byline'));
